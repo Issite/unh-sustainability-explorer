@@ -2,7 +2,7 @@
 
 #### A Flask web server that informs and educates about sustainability efforts at the University of New Hampshire
 
-#### Made by Isaac Allan (isallan06@gmail.com) and Francisca Mato (put@email.here). Original application logic by Theylo Antunes Chaves and James Lafond.
+#### Made by Isaac Allan (isallan06@gmail.com) and Francisca Mato (kwamboka785@gmail.com). Original application logic by Theylo Antunes Chaves and James Lafond.
 ###### Made for COMP705, Prof. Mihaela Sabin, 2026
 
 ## Features
