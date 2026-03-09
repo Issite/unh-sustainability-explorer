@@ -51,7 +51,7 @@ https://stars.aashe.org/institutions/university-of-new-hampshire-nh/report/
 ## Creators/Contributors:
  - Data curated by: James Lafond & Theylo Antunes Chaves
  - Source organizations: UNH Sustainability Institute, UNH Energy Office
- - Date of Publication: 
+ - Date of Publication: 05/02/2026
  - Publisher: Student-created dataset for COMP 705 Course Project
  - URL of Source:
 https://www.unh.edu/sustainability/
@@ -119,18 +119,25 @@ UNH WildCAP reports
 **Week 2:** 03/22/2026-03/28/2026
  - **Both**: Finalize website design.
  - **Isaac**: Implement "search programs" feature routing w/ documentation/tests.
+ - **Fran**: Implement the Browse Programs homepage that lists the 6 categories and test that category links load correctly.
 
 **Week 3:** 03/29/2026-04/04/2026
  - **Isaac**: Begin database integration w/ documentation/tests.
+ - **Fran**: Implement category pages that show programs in each category, create the API endpoint to return all programs, and test that programs display and API returns JSON.
 
 **Week 4:** 04/05/2026-04/11/2026
  - **Isaac**: Finish database integration, finalize documenation/tests.
+ - **Fran**: Implement program detail pages, create the API endpoint for a single program, and test that program IDs load correctly and invalid IDs return errors.
 
 **Week 5:** 04/12/2026-04/18/2026
  - **Isaac**: Begin "take quiz" feature routing w/ documentation/tests.
+ - **Fran**: Implement the statistics page and test that program counts and category totals are correct.
 
 **Week 6:** 04/19/2026-04/25/2026
  - **Isaac**: Finish "take quiz" feature routing w/ documentation/tests.
+ - **Fran**: Integrate your routes and API with Isaac's data and dataset and test all browse pages, statistics, and API endpoint.
+ -**Fran**: merge all the work fix all the bugs and run final tests.
+ 
 
 **Week 7:** 04/26/2026-05/02/2026
  - **Both**: Presentation time!
