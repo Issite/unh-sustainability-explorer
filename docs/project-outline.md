@@ -135,7 +135,7 @@ UNH WildCAP reports
 
 **Week 6:** 04/19/2026-04/25/2026
  - **Isaac**: Finish "take quiz" feature routing w/ documentation/tests.
- - **Fran**: Integrate your routes and API with Isaac's data and dataset and test all browse pages, statistics, and API endpoint.
+ - **Fran**: Integrate routes and API with Isaac's data and dataset and test all browse pages, statistics, and API endpoint.
  -**Fran**: merge all the work fix all the bugs and run final tests.
  
 
