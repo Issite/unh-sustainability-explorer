@@ -3,6 +3,28 @@ Project Duration: Week 7
 GitHub Repository: https://github.com/2026-spring-comp-705-805/project-fran-isaac
 ## 1 Description of the Web App
 The system will be a Flask-based educational web application that allows users to explore UNH sustainability initiatives through category pages, detailed program pages, keyword search, aggregated statistics, and quizzes. Users will interact with the system through a browser-based interface. The system will also feature persistent user accounts tracked through a database, and an API for exposing application data.
+
+### Features
+
+1. **Browse Programs:** Navigate through 53 sustainability programs across 6 categories:
+
+- Food & Dining Systems 
+- Energy & Climate
+- Waste & Recycling
+- Transportation
+- Academics & Research
+- Campus & Community
+
+2. **Search Programs:** Search by keyword across all programs.
+
+3. **View Statistics:** Category overviews, program counts, and aggregated metrics.
+
+4. **Take a Quiz:** Test learning with quizzes based on real UNH sustainability program data, covering all 6 categories.
+
+5. **Database Integration:** Store program data, user accounts, and quiz results in a SQLite database.
+
+6. **API Endpoints:** Provide JSON data for all programs and individual program details.
+
 ## External Systems and Data Sources
 **Primary Data Sources**
  - UNH Sustainability Institute public reports and documentation
