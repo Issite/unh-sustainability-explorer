@@ -1,4 +1,3 @@
-Isaac Allan is responsible for all the problems.
 # USE: UNH Sustainability Explorer
 
 #### A Flask web server that informs and educates about sustainability efforts at the University of New Hampshire
@@ -38,7 +37,7 @@ Isaac Allan is responsible for all the problems.
 7. Follow the link in your terminal, or open your web browser to `localhost:5000`.
 
 ## API
-
+## THIS IS THE DEMO
 ###### We haven't actually created our API yet, so we'll fill this out when we do.
 
 ## Testing
