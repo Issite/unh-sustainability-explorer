@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNH Sustainability Explorer</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="{{ url_for('main.index') }}">UNH Sustainability Explorer</a>
+      <nav>
+        <a href="{{ url_for('main.programs') }}">Menu</a>
+        <a href="{{ url_for('main.programs') }}#search">Search</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="hero card">
+      <p class="eyebrow">COMP 705 Project</p>
+      <h1>Explore UNH Sustainability Programs</h1>
+      <p>
+        Browse category-based initiatives, discover measurable impacts,
+        and prepare for upcoming program quizzes.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="{{ url_for('main.programs') }}">Browse Programs</a>
+        <a class="button button-secondary" href="{{ url_for('main.programs') }}#search">Search by Keyword</a>
+      </div>
+    </section>
+
+    <section class="card" id="menu-overview">
+      <h2>Program Categories</h2>
+      <p>Start with a category to see related initiatives.</p>
+      <div class="category-grid">
+        {% for category in categories %}
+        <article class="category-card">
+          <h3>{{ category.name }}</h3>
+          <p>{{ category.description }}</p>
+          <a href="{{ url_for('main.programs', category=category.slug) }}">View programs</a>
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>What’s Next</h2>
+      <p>
+        Statistics and deeper analytics will be added in a future sprint.
+        For now, use the Programs page to browse and search initiatives.
+      </p>
+      <a class="button" href="{{ url_for('main.programs') }}">Go to Programs</a>
+    </section>
+  </main>
+</body>
+</html>

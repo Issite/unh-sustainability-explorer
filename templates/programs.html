@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Programs | UNH Sustainability Explorer</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container nav-wrap">
+			<a class="brand" href="{{ url_for('main.index') }}">UNH Sustainability Explorer</a>
+			<nav>
+				<a href="{{ url_for('main.programs') }}">Menu</a>
+				<a href="#search">Search</a>
+				<a href="#statistics">Statistics</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container page-content">
+		<section class="card">
+			<h1>Browse Sustainability Programs</h1>
+			<p>
+				Filter by category, read program summaries, and launch a quiz route
+				from each card.
+			</p>
+			<form action="{{ url_for('main.programs') }}" method="get" class="search-form" id="search">
+				<label for="q">Search programs by keyword</label>
+				<input
+					id="q"
+					name="q"
+					type="text"
+					value="{{ search_query }}"
+					placeholder="Try: compost, transit, climate, curriculum"
+				>
+				{% if active_category %}
+				<input type="hidden" name="category" value="{{ active_category }}">
+				{% endif %}
+				<button type="submit">Refine Program List</button>
+			</form>
+			{% if search_query %}
+			<p>Showing filtered results for “{{ search_query }}”.</p>
+			{% endif %}
+			<div class="filter-row">
+				<a class="pill {% if not active_category %}is-active{% endif %}" href="{{ url_for('main.programs', q=search_query) }}">All</a>
+				{% for category in categories %}
+				<a
+					class="pill {% if active_category == category.slug %}is-active{% endif %}"
+					href="{{ url_for('main.programs', category=category.slug, q=search_query) }}"
+				>
+					{{ category.name }}
+				</a>
+				{% endfor %}
+			</div>
+		</section>
+
+		<section class="program-grid">
+			{% for program in programs %}
+			<article class="card program-card">
+				<p class="eyebrow">{{ program.category_name }}</p>
+				<h2>{{ program.name }}</h2>
+				<p>{{ program.summary }}</p>
+				<p class="impact"><strong>Impact:</strong> {{ program.impact }}</p>
+				<ul class="tag-list">
+					{% for keyword in program.keywords %}
+					<li>{{ keyword }}</li>
+					{% endfor %}
+				</ul>
+				<div class="program-actions">
+					<a class="button button-secondary" href="{{ url_for('main.api_program_by_id', program_id=program.id) }}">Program API</a>
+					<a class="button" href="{{ url_for('main.quiz_placeholder', program_id=program.id) }}">Quiz</a>
+				</div>
+			</article>
+			{% else %}
+			<article class="card empty-state">
+				<h2>No programs matched your current filters.</h2>
+				<p>Try adjusting the keyword search, category filter, or both.</p>
+				<a class="button" href="{{ url_for('main.programs') }}">Reset Filters</a>
+			</article>
+			{% endfor %}
+		</section>
+
+		<section class="card" id="statistics">
+			<h2>Program Statistics</h2>
+			<div class="stats-grid">
+				<article>
+					<h3>{{ stats.total_programs }}</h3>
+					<p>Total programs currently listed</p>
+				</article>
+				<article>
+					<h3>{{ stats.total_categories }}</h3>
+					<p>Categories represented</p>
+				</article>
+			</div>
+			<ul class="stats-list">
+				{% for category_stat in stats.category_breakdown %}
+				<li>
+					<span>{{ category_stat.name }}</span>
+					<strong>{{ category_stat.count }}</strong>
+				</li>
+				{% endfor %}
+			</ul>
+		</section>
+	</main>
+</body>
+</html>
