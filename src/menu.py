@@ -1,6 +1,6 @@
 """Menu class for displaying navigation options."""
 
-from models.menu_item import MenuItem
+from src.menu_item import MenuItem
 
 
 class Menu:

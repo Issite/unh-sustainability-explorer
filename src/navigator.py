@@ -1,8 +1,8 @@
 """Navigator class for browsing sustainability programs."""
 
-from models.menu import Menu
-from models.menu_item import MenuItem
-from models.category import Category
+from src.menu import Menu
+from src.menu_item import MenuItem
+from src.category import Category
 
 # Section configurations for program details menu
 DICT_SECTIONS = [
