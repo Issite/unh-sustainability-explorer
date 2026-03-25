@@ -1,6 +1,0 @@
-3/08/2026
-* Met on a voice call
-* Set up workspace folder structure
-* Made .gitignore
-* Made README first draft
-* Complete project outline

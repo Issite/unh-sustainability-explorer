@@ -10,6 +10,7 @@ from flask import (
 
 main = Blueprint("main", __name__)
 
+# TODO: Replace dummy data with original data
 CATEGORIES = [
     {
         "slug": "food-dining",
@@ -276,6 +277,7 @@ def programs() -> str:
     query = request.args.get("q", "").strip()
     category_filter = request.args.get("category", "").strip()
     all_programs = (
+        # TODO: Integrate original browse/search logic
         _search_programs(query)
         if query
         else _programs_with_category()
@@ -303,7 +305,7 @@ def search() -> str:
 
 @main.route("/statistics")
 def statistics_page() -> str:
-    return redirect(url_for("main.programs") + "#statistics")
+    return "Coming soon!"
 
 
 @main.route("/quiz/<program_id>")
@@ -318,28 +320,6 @@ def quiz_placeholder(program_id: str):
         200,
     )
 
-
-@main.route("/api/programs")
-def api_programs():
-    category_filter = request.args.get("category", "").strip()
-    data = _programs_with_category()
-    if category_filter:
-        data = [
-            program
-            for program in data
-            if program["category"] == category_filter
-        ]
-    return jsonify(data), 200
-
-
-@main.route("/api/programs/<program_id>")
-def api_program_by_id(program_id: str):
-    for program in _programs_with_category():
-        if program["id"] == program_id:
-            return jsonify(program), 200
-    return jsonify({"error": f"Program '{program_id}' not found"}), 404
-
-
 def create_app() -> Flask:
     app = Flask(
         __name__,
@@ -348,7 +328,3 @@ def create_app() -> Flask:
     )
     app.register_blueprint(main)
     return app
-
-
-if __name__ == "__main__":
-    create_app().run(debug=False)
