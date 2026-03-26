@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}UNH Sustainability Explorer{% endblock %}
+
+{% block content %} 
+<section class="hero card">
+    <p class="eyebrow">COMP 705 Project</p>
+    <h1>Explore UNH Sustainability Programs</h1>
+    <p>
+    Browse category-based initiatives, discover measurable impacts,
+    and prepare for program quizzes.
+    </p>
+    <div class="hero-actions">
+    <a class="button" href="{{ url_for('main.programs') }}">Browse Programs</a>
+    <a class="button button-secondary" href="{{ url_for('main.statistics') }}">View Statistics</a>
+    </div>
+</section>
+
+<section class="card" id="menu-overview">
+    <h2>Program Categories</h2>
+    <p>Start with a category to see related initiatives.</p>
+    <div class="category-grid">
+    {% for category in categories %}
+    <article class="category-card">
+        <h3>{{ category.name }}</h3>
+        <p>{{ category.description }}</p>
+        <a href="{{ url_for('main.programs', category=category.slug) }}">View programs</a>
+    </article>
+    {% endfor %}
+    </div>
+</section>
+{% endblock %}

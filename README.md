@@ -37,7 +37,7 @@
 7. Follow the link in your terminal, or open your web browser to `localhost:5000`.
 
 ## API
-## THIS IS THE DEMO
+
 ###### We haven't actually created our API yet, so we'll fill this out when we do.
 
 ## Testing

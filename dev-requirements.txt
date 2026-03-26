@@ -1,0 +1,7 @@
+ruff
+mypy
+pylint
+pytest
+bandit
+vulture
+pdoc

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}Programs | UNH Sustainability Explorer{% endblock %}
+
+{% block content %}
+<section class="card">
+	<h1>Browse Sustainability Programs</h1>
+	<p>
+		Filter by category, read program summaries, and launch a quiz route
+		from each card.
+	</p>
+	<form action="{{ url_for('main.programs') }}" method="get" class="search-form" id="search">
+		<label for="q">Search programs by keyword</label>
+		<input
+			id="q"
+			name="q"
+			type="text"
+			value="{{ search_query }}"
+			placeholder="Try: compost, transit, climate, curriculum"
+		>
+		{% if active_category %}
+		<input type="hidden" name="category" value="{{ active_category }}">
+		{% endif %}
+		<button type="submit">Refine Program List</button>
+	</form>
+	{% if search_query %}
+	<p>Showing filtered results for “{{ search_query }}”.</p>
+	{% endif %}
+	<div class="filter-row">
+		<a class="pill {% if not active_category %}is-active{% endif %}" href="{{ url_for('main.programs', q=search_query) }}">All</a>
+		{% for category in categories %}
+		<a
+			class="pill {% if active_category == category.slug %}is-active{% endif %}"
+			href="{{ url_for('main.programs', category=category.slug, q=search_query) }}"
+		>
+			{{ category.name }}
+		</a>
+		{% endfor %}
+	</div>
+</section>
+
+<section class="program-grid">
+	{% for program in programs %}
+	<article class="card program-card">
+		<p class="eyebrow">{{ program.category_name }}</p>
+		<h2>{{ program.name }}</h2>
+		<p>{{ program.summary }}</p>
+		<p class="impact"><strong>Impact:</strong> {{ program.impact }}</p>
+		<ul class="tag-list">
+			{% for keyword in program.keywords %}
+			<li>{{ keyword }}</li>
+			{% endfor %}
+		</ul>
+		<div class="program-actions">
+			<a class="button button-secondary" href="{{ url_for('main.programs', program_id=program.id) }}">Program API</a>
+			<a class="button" href="{{ url_for('main.programs', program_id=program.id) }}">Quiz</a>
+		</div>
+	</article>
+	{% else %}
+	<article class="card empty-state">
+		<h2>No programs matched your current filters.</h2>
+		<p>Try adjusting the keyword search, category filter, or both.</p>
+		<a class="button" href="{{ url_for('main.programs') }}">Reset Filters</a>
+	</article>
+	{% endfor %}
+</section>
+{% endblock %}
