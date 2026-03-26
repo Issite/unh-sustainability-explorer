@@ -276,12 +276,11 @@ def index() -> str:
 def programs() -> str:
     query = request.args.get("q", "").strip()
     category_filter = request.args.get("category", "").strip()
-    all_programs = (
-        # TODO: Integrate original browse/search logic
-        _search_programs(query)
-        if query
-        else _programs_with_category()
-    )
+    # TODO: Replace with actual search and category filtering logic
+    if query:
+        all_programs = _search_programs(query)
+    else:
+        all_programs = _programs_with_category()
     filtered_programs = [
         program
         for program in all_programs
@@ -297,14 +296,8 @@ def programs() -> str:
     )
 
 
-@main.route("/search")
-def search() -> str:
-    query = request.args.get("q", "").strip()
-    return redirect(url_for("main.programs", q=query))
-
-
 @main.route("/statistics")
-def statistics_page() -> str:
+def statistics() -> str:
     return "Coming soon!"
 
 
