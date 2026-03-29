@@ -1,0 +1,407 @@
+{
+  "category": "Campus & Community",
+  "last_updated": "2025-11-23",
+  "data_source": "UNH official websites, sustainability institute pages, and campus program documentation",
+  "programs": [
+    {
+      "program_id": "CC001",
+      "program_name": "LEED Building Standards and Green Design",
+      "description": "UNH commitment to sustainable building design, construction and operations with LEED-equivalent standards for all new construction and major renovations. Multiple buildings achieved LEED certification including gold and silver levels.",
+      "category": "Campus & Community",
+      "subcategory": "Campus Operations",
+      "status": "Active",
+      "policy_commitment": "LEED Silver equivalent for all new construction and major renovations per American College & University Presidents Climate Commitment",
+      "planning_guidelines": {
+        "document": "UNH Planning, Design and Construction Guidelines",
+        "requirement": "All projects must meet LEED basic certified level equivalent at minimum",
+        "focus_areas": [
+          "Occupant health (indoor air quality, natural light)",
+          "Resource use (energy, water, materials)",
+          "Site management (grounds and stormwater)",
+          "Non-vehicle transportation access"
+        ]
+      },
+      "achievements": {
+        "leed_buildings": [
+          "Peter T. Paul College of Business and Economics - LEED Gold (2013)",
+          "James Hall renovation - LEED Gold (2010)",
+          "DeMeritt Hall renovation - LEED Silver (2008)"
+        ],
+        "energy_star": "One of first US campuses to receive EPA ENERGY STAR rating for residence halls",
+        "stars_performance": "40% of total points (4.63/7) vs AASHE average of 28.32%"
+      },
+      "sustainable_practices": {
+        "green_cleaning": "Training on green products and practices",
+        "waste_management": "Construction and demolition recycling requirements",
+        "indoor_air_quality": "IAQ Management Plan developed with OEHS",
+        "procurement": "Mandate for Energy STAR, WaterSense, ECOLOGO certified products"
+      },
+      "related_programs": ["CC002"],
+      "sources": [
+        "www.unh.edu/sustainability/operations/buildings",
+        "reports.aashe.org/institutions/university-of-new-hampshire-nh"
+      ]
+    },
+    {
+      "program_id": "CC002",
+      "program_name": "Sustainability Dashboard",
+      "description": "Comprehensive tracking and reporting system showcasing UNH's sustainability achievements across campus operations. Public dashboard highlighting performance in climate, energy, buildings, food, transportation, waste, and water.",
+      "category": "Campus & Community",
+      "subcategory": "Performance Tracking",
+      "status": "Active",
+      "stars_rating": "Platinum - highest possible rating, one of fewer than 10 universities nationally",
+      "stars_history": "Platinum rated since 2017",
+      "key_achievements": {
+        "climate": "Emitting 2/3 less carbon pollution than average reporting campus",
+        "energy": "Self-generate 100% of energy use",
+        "buildings": "One of first US campuses with EPA ENERGY STAR residence halls",
+        "food": "Fair Trade Certified since 2021, state's only 4-star Green Restaurants (2)",
+        "transportation": "All new transit purchases since 2008 CARB certified B20 diesel or CNG",
+        "waste": "Trash 2 Treasure diverted 170+ tons from landfills, saved students $500K+",
+        "water": "679 gallon annual reduction per person since 2006"
+      },
+      "governance": "Guided by UNH's Sustainability Task Force for over a decade",
+      "reporting_framework": "AASHE's Sustainability Tracking, Assessment & Rating System (STARS)",
+      "related_programs": ["CC001", "CC003", "CC007"],
+      "sources": [
+        "www.unh.edu/sustainability/sustainability-dashboard"
+      ]
+    },
+    {
+      "program_id": "CC003",
+      "program_name": "Sustainability Advocates Program",
+      "description": "Residence hall peer-to-peer education and engagement program partnering between Sustainability Institute and Residence Life. Students elected to hall council positions work to cultivate culture of sustainability on campus.",
+      "category": "Campus & Community",
+      "subcategory": "Student Engagement",
+      "status": "Active",
+      "partnership": "Sustainability Institute and Residence Life collaboration",
+      "mission": "Cultivate culture of sustainability on campus, raise awareness, foster shared understanding, identify gaps and improvements",
+      "program_structure": {
+        "positions": "Elected position on residence hall councils",
+        "meetings": "Weekly meetings with Sustainability Advocates Intern",
+        "training": "Presentations on campus sustainability topics",
+        "activities": "Hall council sustainability events and socials"
+      },
+      "responsibilities": [
+        "Encourage sustainable practices in residence halls",
+        "Connect students to sustainability resources and opportunities",
+        "Develop and host sustainability-focused events",
+        "Distribute recycling information and materials",
+        "Write articles for semester newsletter"
+      ],
+      "topics_covered": [
+        "Energy on campus and Cogeneration Plant",
+        "Paper towels vs air hand dryers",
+        "Electronic waste management",
+        "Wildlife on campus",
+        "Sustainable eating",
+        "Trash 2 Treasure program"
+      ],
+      "participating_halls": [
+        "Alexander", "Handler", "McLaughlin", "Stoke", 
+        "Mills", "Hubbard", "Fairchild", "Congreve", 
+        "Hunter", "Williamson", "Upper Quad"
+      ],
+      "related_programs": ["CC004", "CC005"],
+      "sources": [
+        "www.unh.edu/sustainability/student-education-engagement/sustainability-advocates",
+        "www.unh.edu/sustainability/blog/2023/01/sustainability-advocates-empowered"
+      ]
+    },
+    {
+      "program_id": "CC004",
+      "program_name": "Fair Trade Campus Certification",
+      "description": "UNH achieved Fair Trade Certified status in 2021 through student-led campaign working collaboratively with Hospitality Services, Dining Services, and the Sustainability Institute.",
+      "category": "Campus & Community",
+      "subcategory": "Campus Operations",
+      "status": "Active",
+      "certification_date": "2021",
+      "campaign_requirements": [
+        "Four outreach events about Fair Trade",
+        "Three offices/events committed to using Fair Trade offerings",
+        "Two Fair Trade products offered at every dining outlet",
+        "Fair Trade Resolution passed by UNH Administration"
+      ],
+      "student_leadership": "Net Impact student organization led the campaign",
+      "collaborative_departments": [
+        "Sustainability Institute",
+        "Hospitality Services",
+        "Dining Services",
+        "Catering"
+      ],
+      "impact_areas": {
+        "people": "Fair wages and working conditions for producers",
+        "planet": "Environmental sustainability in supply chains",
+        "profit": "Economic sustainability for farmers and workers"
+      },
+      "integration_benefits": "Leveraged existing STARS rating data tracking to streamline Fair Trade product monitoring",
+      "related_programs": ["CC007", "CC008"],
+      "sources": [
+        "www.unh.edu/sustainability/blog/2021/07/becoming-fair-trade-certified-campus",
+        "admissions.unh.edu/blog/2023/01/sustainability-unh-what-does-it-mean"
+      ]
+    },
+    {
+      "program_id": "CC005",
+      "program_name": "Sustainability Institute Internships",
+      "description": "Part-time paid positions during academic year supporting UNH Task Forces, advancing Sustainability Institute goals, and strengthening peer-to-peer outreach efforts across campus operations.",
+      "category": "Campus & Community",
+      "subcategory": "Student Engagement",
+      "status": "Active",
+      "employment_details": {
+        "type": "Part-time paid positions",
+        "duration": "Academic year",
+        "application": "Annual application process"
+      },
+      "internship_positions": [
+        "Sustainability Advocates Program Lead",
+        "Student Sustainability Network Newsletter Coordinator",
+        "Trash 2 Treasure Program Intern",
+        "Cat's Cupboard Food Pantry Intern",
+        "Cat Trax Bike Share Intern",
+        "Pollinator Garden Intern",
+        "Stormwater Intern"
+      ],
+      "learning_outcomes": [
+        "Understand complexities of making change in large organizations",
+        "Develop professional skills applicable across sectors",
+        "Contribute tangibly to UNH's sustainability leadership",
+        "Build networks with dedicated colleagues"
+      ],
+      "program_impacts": {
+        "sustainability_advocates": "Lead weekly meetings for residence hall program",
+        "newsletter": "Weekly email to student sustainability network",
+        "trash_2_treasure": "Coordinate collections and outreach",
+        "food_pantry": "Address campus food insecurity",
+        "cat_trax": "Monitor bike fleet and user support",
+        "pollinator_gardens": "Plan, plant, maintain campus gardens",
+        "stormwater": "Assess systems and conduct outreach"
+      },
+      "related_programs": ["CC003", "CC006"],
+      "sources": [
+        "www.unh.edu/sustainability/sustainability-institute-internships"
+      ]
+    },
+    {
+      "program_id": "CC006",
+      "program_name": "UNH Sustainability Awards",
+      "description": "Annual program celebrating and incentivizing sustainability work across four categories: research and scholarship, curriculum development and teaching, campus initiatives and culture, and external engagement.",
+      "category": "Campus & Community",
+      "subcategory": "Recognition Programs",
+      "status": "Paused in 2024",
+      "launch_year": "2021",
+      "coordination": "Sustainability Institute",
+      "award_categories": [
+        "Research and Scholarship",
+        "Curriculum Development and Teaching",
+        "Campus Operations, Initiatives and Culture",
+        "External Engagement"
+      ],
+      "recognition_benefits": {
+        "ceremony": "Annual recognition ceremony",
+        "certificate": "Certificate of recognition",
+        "visibility": "Featured on Sustainability Institute website",
+        "funding": "Up to $2,500 financial incentive award to extend work"
+      },
+      "impact_metrics": {
+        "2021_2023": "Over 150 faculty, staff, students, and alumni received awards"
+      },
+      "notable_recipients": {
+        "hospitality_services": "Zero waste efforts, reusable containers, vegetarian/vegan options, Green Restaurant Certifications",
+        "shoals_marine_lab": "Sustainability Engineering Internship program for renewable energy",
+        "john_aber": "20+ years advancing UNH sustainability leadership, Energy Task Force establishment"
+      },
+      "framework": "UN's 17 Sustainable Development Goals",
+      "related_programs": ["CC002", "CC007"],
+      "sources": [
+        "www.unh.edu/sustainability/campus-initiatives/unh-sustainability-awards"
+      ]
+    },
+    {
+      "program_id": "CC007",
+      "program_name": "Green Certified Dining",
+      "description": "UNH dining halls achieved highest level Green Restaurant Certification in the state, with two 4-star certified facilities. Comprehensive sustainable food sourcing and waste reduction initiatives.",
+      "category": "Campus & Community",
+      "subcategory": "Food Systems",
+      "status": "Active",
+      "certifications": {
+        "green_restaurant": "Two 4-star Certified Green Restaurants (only ones in NH)",
+        "fair_trade": "Campus certified since 2021"
+      },
+      "sustainable_practices": [
+        "Local and sustainable food sourcing",
+        "Take Less, Waste Less Campaign",
+        "Reusable container pilot program at Dairy Bar",
+        "Expanded vegetarian/vegan options",
+        "Swipe it Forward food insecurity program",
+        "Trayless dining to reduce waste",
+        "Composting and recycling programs"
+      ],
+      "partnerships": [
+        "Local farms and producers",
+        "Durham Farmer's Market",
+        "UNH Organic Garden Club",
+        "Food Solutions New England"
+      ],
+      "special_events": [
+        "Local Harvest Feast each fall",
+        "Spring Harvest Dinner with local products"
+      ],
+      "related_programs": ["CC002", "CC004"],
+      "sources": [
+        "www.unh.edu/sustainability/campus-initiatives/unh-sustainability-awards",
+        "www.unh.edu/sustainability/sustainability-dashboard"
+      ]
+    },
+    {
+      "program_id": "CC008",
+      "program_name": "21-Day Racial Equity Habit-Building Challenge",
+      "description": "Annual campus-wide initiative brought by Food Solutions New England and the Sustainability Institute to build effective social justice habits addressing race, power, privilege, and leadership in food systems and beyond.",
+      "category": "Campus & Community",
+      "subcategory": "Diversity & Equity",
+      "status": "Active",
+      "launch_year": "2018 at UNH",
+      "coordination": "Sustainability Institute through Haas Professorship",
+      "program_structure": {
+        "duration": "21 days (Monday-Friday for 3 weeks)",
+        "format": "Daily email prompts with readings, videos, audio",
+        "time_commitment": "10-15 minutes daily",
+        "discussion": "Online forums and campus events"
+      },
+      "campus_partnerships": [
+        "Agriculture, Nutrition and Food Systems",
+        "Communications",
+        "Psychology",
+        "Social Work",
+        "Paul College",
+        "Hospitality and Dining Services",
+        "Office of Community, Equity and Diversity"
+      ],
+      "2019_impact": "Over 500 UNH participants",
+      "activities": [
+        "Launch events with speakers",
+        "Facilitated discussions",
+        "Cooking demonstrations",
+        "Tea Time discussions on conscious consumerism"
+      ],
+      "framework": "Democratic empowerment, racial equity and dignity for all, sustainability, trust",
+      "integration": "Connected to Spring Harvest Dinner menu design",
+      "related_programs": ["CC004", "CC009"],
+      "sources": [
+        "www.unh.edu/sustainability/21-day",
+        "foodsolutionsne.org/21-day-racial-equity-habit-building-challenge"
+      ]
+    },
+    {
+      "program_id": "CC009",
+      "program_name": "Sustainability Task Force",
+      "description": "Overarching coordinator ensuring sustainability work across campus is guided by shared vision. Brings together faculty, staff and students from across campus to collaborate across fields, disciplines and sectors.",
+      "category": "Campus & Community",
+      "subcategory": "Governance",
+      "status": "Active",
+      "establishment": "Over a decade of operation",
+      "role": "Guide and coordinate sustainability initiatives university-wide",
+      "responsibilities": [
+        "Assess progress across performance categories",
+        "Conduct sustainability inventories",
+        "Identify opportunities for growth",
+        "Report through STARS rating system",
+        "Coordinate between departments and programs"
+      ],
+      "composition": "Faculty, staff and students from across campus",
+      "working_approach": "Collaborative across fields, disciplines and sectors, working in creative and unconventional ways",
+      "reporting": "Annual STARS reporting to AASHE",
+      "achievements": {
+        "stars_platinum": "Maintained since 2017",
+        "carbon_reduction": "2/3 less emissions than average campus",
+        "renewable_energy": "100% renewable electricity"
+      },
+      "related_programs": ["CC002", "CC006"],
+      "sources": [
+        "www.unh.edu/sustainability/about",
+        "www.unh.edu/sustainability/sustainability-dashboard"
+      ]
+    },
+    {
+      "program_id": "CC010",
+      "program_name": "Professional Development in Sustainability",
+      "description": "Suite of training programs and certificates for faculty, staff, students and community members to develop sustainability skills, including carbon footprinting certificate and diversity/equity trainings.",
+      "category": "Campus & Community",
+      "subcategory": "Professional Development",
+      "status": "Active",
+      "programs_offered": {
+        "carbon_footprinting_certificate": {
+          "provider": "Partnership with UNH Professional Development and Training",
+          "content": "Basic GHG accounting concepts, tools and resources",
+          "audience": "Faculty, staff, students, community members",
+          "outcome": "Prepared to tackle GHG inventory for organizations"
+        },
+        "leed_green_associate": {
+          "provider": "Partnership with Everblue Training",
+          "format": "On-demand online program",
+          "certification": "USGBC LEED Green Associate"
+        },
+        "sustainability_module": {
+          "format": "Online tutorial with videos and questions",
+          "content": "UNH sustainability history, definition, practices",
+          "audience": "All UNH community members"
+        },
+        "diversity_equity_trainings": {
+          "provider": "Office of Community, Equity and Diversity",
+          "programs": ["Social Justice Educator Training", "Safe Zones Training"]
+        }
+      },
+      "faculty_staff_incentives": [
+        "Open Access Incentive Program",
+        "UNH Sustainability Awards funding",
+        "Paid day for community service",
+        "Work/life flexibility",
+        "Sustainable retirement investing options"
+      ],
+      "related_programs": ["CC006", "CC008"],
+      "sources": [
+        "www.unh.edu/sustainability/campus-initiatives/professional-development",
+        "training.unh.edu/leed"
+      ]
+    },
+    {
+      "program_id": "CC011",
+      "program_name": "Earth Day at UNH",
+      "description": "Annual campus-wide celebration with events addressing climate crisis alongside poverty, systemic racism, inequality, health, education, and economic growth through sustainability lens.",
+      "category": "Campus & Community",
+      "subcategory": "Campus Events",
+      "status": "Active",
+      "timing": "Week of April 21-27 annually",
+      "event_types": {
+        "in_person": "Campus activities and demonstrations",
+        "virtual": "Online discussions and presentations",
+        "hybrid": "Mixed format following COVID-19 policies"
+      },
+      "typical_activities": [
+        "Sustainability Research Symposium at Undergraduate Research Conference",
+        "Changemaker Speaker Series with authors and entrepreneurs",
+        "Spring Harvest Dinner featuring local products",
+        "Student Environmental Action Coalition activities",
+        "Hip-hop and environmental justice discussions",
+        "Music performances and literary readings"
+      ],
+      "partnerships": [
+        "Student Environmental Action Coalition",
+        "Earth Systems Research Center",
+        "Institute for the Study of Earth, Oceans and Space",
+        "College of Liberal Arts",
+        "Changemaker Collaborative",
+        "Freedom Café"
+      ],
+      "special_features": {
+        "tea_time": "Fair-trade tea discussions on conscious consumerism",
+        "residence_hall_engagement": "Free fair-trade tea for participating halls",
+        "racial_equity_integration": "Connected to 21-Day Challenge"
+      },
+      "related_programs": ["CC008"],
+      "sources": [
+        "www.unh.edu/sustainability/blog/2021/04/earth-day-unh"
+      ]
+    }
+  ]
+}

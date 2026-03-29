@@ -1,0 +1,314 @@
+{
+  "category": {
+    "name": "Food & Dining Systems",
+    "description": "The University of New Hampshire has developed a comprehensive approach to creating a sustainable food system on campus. This includes programs that address every aspect of food sustainability: from sourcing food locally to reduce transportation emissions, to composting food waste to create nutrient-rich soil, to ensuring food security for all students, to operating dining facilities with minimal environmental impact.",
+    "total_programs": 8,
+    "last_updated": "2025-10-27",
+    "data_sources": "This dataset was compiled from official UNH websites and transcripts from the UNH Sustainability Video Series available on YouTube"
+  },
+  "programs": [
+    {
+      "program_id": "FD001",
+      "program_name": "Campus Composting Program",
+      "full_description": "For nearly two decades, UNH has operated a comprehensive composting program that represents a true closed-loop system. Food waste from all three dining halls (Holloway Commons, Philbrook Hall, and Stillings), as well as from the Memorial Union Building and select residence halls, is collected and transported to Kingman Research Farm in Madbury. The program processes between 25,000 and 40,000 pounds of food waste every month during the academic year, totaling over 200,000 pounds annually. This food waste is transformed into nutrient-rich compost through a process called windrow composting, where long piles of organic matter are regularly turned to ensure proper decomposition. The finished compost is then used to fertilize UNH's research fields, which grow produce that comes back to the dining halls, creating a complete cycle from plate to farm and back to plate.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Waste Reduction",
+      "status": "Active",
+      "launch_date": "The program began in the mid-1990s and was significantly expanded in 2006 when UNH Dining staff took over collection duties from student interns",
+      "how_it_works": {
+        "step_1": "Food waste is collected from dining halls using special machines called food waste pulpers, which grind the waste into a pulp that is easier to transport and compost",
+        "step_2": "UNH Dining staff load buckets of this pulped waste onto trucks and transport them to Kingman Research Farm",
+        "step_3": "At the farm, the waste is added to windrows (long compost piles) that also contain manure, sawdust, and other organic materials",
+        "step_4": "The windrows reach internal temperatures of 130 degrees Fahrenheit as the materials break down",
+        "step_5": "After approximately one year of decomposition and regular turning, the finished compost is ready to be spread on UNH's research fields",
+        "step_6": "The fields fertilized with this compost grow vegetables that are harvested and served in the dining halls"
+      },
+      "key_metrics": {
+        "monthly_collection": "Between 25,000 and 40,000 pounds of food waste are collected each month during the academic year",
+        "annual_diversion": "Over 200,000 pounds (104 tons) of food waste are diverted from landfills annually",
+        "waste_efficiency": "UNH maintains an exceptionally low waste rate of only 1.7 ounces per plate",
+        "weekly_meal_service": "The dining halls serve approximately 70,000 meals per week, making the low waste rate even more impressive"
+      },
+      "environmental_benefits": {
+        "landfill_reduction": "By diverting 104 tons of food waste annually, UNH prevents this material from taking up space in landfills",
+        "methane_prevention": "When food waste decomposes in landfills without oxygen, it produces methane, a greenhouse gas 25 times more potent than carbon dioxide. Composting prevents this",
+        "soil_enrichment": "The compost improves soil texture, water-holding capacity, and nutrient levels in UNH's agricultural fields",
+        "closed_loop_benefit": "By using the compost to grow food for campus, UNH reduces the need for synthetic fertilizers and creates a sustainable cycle"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 6 discusses the composting program at timestamp 3:03-3:24, explaining how 104 tons of food waste are composted annually",
+        "https://www.unh.edu/sustainability/waste - Official UNH sustainability page detailing waste management programs",
+        "https://www.unh.edu/unhtoday/2023/06/look-at-unh-composting-program - Detailed article about the history and operations of the composting program"
+      ]
+    },
+    {
+      "program_id": "FD002",
+      "program_name": "Local Food Sourcing Initiative",
+      "full_description": "UNH Dining Services has made a strong commitment to purchasing food from local sources whenever possible, with 20-25% of all food purchases coming from farms and producers within 250 miles of campus. This initiative supports the regional agricultural economy while reducing the environmental impact of long-distance food transportation. The program includes partnerships with local dairy farms, vegetable growers, seafood suppliers, and beef producers. The crown jewel of this initiative is the annual Local Harvest Feast, where every single ingredient used in meals served that day comes from within 100 miles of campus. This special event demonstrates what's possible when a university prioritizes local sourcing and serves as an educational opportunity for students to learn about regional food systems.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Local Sourcing",
+      "status": "Active",
+      "how_it_works": {
+        "vendor_partnerships": "UNH Dining Services has established relationships with dozens of local farms and food producers, creating a network of suppliers who can provide fresh, seasonal products",
+        "seasonal_planning": "Menus are planned around seasonal availability of local products, with dishes changing throughout the year to feature what's fresh and available",
+        "campus_production": "UNH's own farms (Woodman Farm and Kingman Farm) contribute over 3,000 pounds of produce annually to the dining halls",
+        "annual_showcase": "The Local Harvest Feast serves as an annual celebration and demonstration of local sourcing, with farmers often present to meet students and discuss their operations"
+      },
+      "key_metrics": {
+        "local_percentage": "20-25% of all food purchases come from within 250 miles of campus",
+        "special_event_radius": "The annual Local Harvest Feast sources 100% of ingredients from within 100 miles",
+        "campus_contribution": "Over 3,000 pounds of produce come directly from UNH's own farms and student gardens",
+        "economic_impact": "Millions of dollars are spent annually with regional farms and producers, supporting the local economy"
+      },
+      "local_products_featured": {
+        "dairy": "Milk, cheese, yogurt, and ice cream from New Hampshire and nearby dairy farms",
+        "produce": "Seasonal vegetables and fruits from regional farms, including apples, squash, lettuce, and root vegetables",
+        "proteins": "Beef from regional producers, seafood from the New Hampshire and Maine coasts",
+        "specialty_items": "Maple syrup, honey, and other specialty products from local producers"
+      },
+      "educational_value": {
+        "farm_visits": "Students can visit partner farms to see where their food comes from",
+        "farmer_interactions": "Farmers are invited to campus to meet students and share their stories",
+        "menu_education": "Dining halls highlight local items on menus to educate students about seasonal eating"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 5 at timestamp 1:02-1:11 discusses UNH's commitment to purchasing local food",
+        "https://www.unh.edu/unhtoday/2023/09/unh-dining-halls-earn-highest-ranking-possible-green-restaurant-association - Article mentioning the annual harvest dinner that sources everything within 100 miles"
+      ]
+    },
+    {
+      "program_id": "FD003",
+      "program_name": "Green Restaurant Certification Excellence",
+      "full_description": "UNH has achieved a remarkable distinction in sustainable dining operations: both of its main dining halls, Holloway Commons and Philbrook Hall, have earned 4-star certification from the Green Restaurant Association (GRA), the highest level available. This makes UNH one of only two universities in the entire United States where all dining halls have achieved this top rating, and these are the only 4-star certified green restaurants in the state of New Hampshire. The certification evaluates restaurants across multiple environmental categories including energy use, water efficiency, waste reduction, sustainable food sourcing, chemical and pollution reduction, and use of disposables. Additionally, the UNH Dairy Bar and UNH Conferences and Catering have achieved 3-star certification, demonstrating a campus-wide commitment to sustainable dining operations.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Sustainable Operations",
+      "status": "Active",
+      "launch_date": "Initial certifications began in 2016, with the 4-star achievement reached in 2023",
+      "certification_requirements": {
+        "energy_efficiency": "Use of Energy Star certified equipment, LED lighting, and energy management systems to minimize electricity consumption",
+        "water_conservation": "Installation of low-flow faucets, use of air-cooled instead of water-cooled refrigeration, and water-efficient dishwashing systems",
+        "waste_reduction": "Comprehensive composting and recycling programs, elimination of single-use items where possible, and food waste reduction initiatives",
+        "sustainable_food": "Commitment to local sourcing, plant-based options, sustainable seafood, and Fair Trade products",
+        "chemical_reduction": "Use of green cleaning products, integrated pest management, and reduction of harmful chemicals",
+        "disposables_reduction": "Elimination of polystyrene foam, reduction of single-use plastics, and use of compostable serviceware when reusables aren't possible"
+      },
+      "specific_achievements": {
+        "point_threshold": "Each dining hall had to achieve over 300 GreenPoints to earn 4-star status",
+        "continuous_improvement": "The dining halls improved from 2-star to 3-star to 4-star certification through ongoing sustainability efforts",
+        "state_leadership": "These are the only 4-star Green Restaurants in New Hampshire, setting an example for other institutions"
+      },
+      "impact_on_operations": {
+        "daily_practices": "Every aspect of dining operations has been evaluated and optimized for sustainability",
+        "staff_training": "All dining staff are trained in sustainable practices and understand their role in maintaining certification",
+        "ongoing_monitoring": "Regular audits and assessments ensure continued compliance with certification standards"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 5 at timestamp 2:34-2:51 announces the 4-star certification achievement",
+        "https://www.unh.edu/unhtoday/2023/09/unh-dining-halls-earn-highest-ranking-possible-green-restaurant-association - Detailed article about achieving 4-star status",
+        "https://www.unh.edu/dining/sustainability/sustainable-efforts - Overview of all sustainable dining efforts"
+      ]
+    },
+    {
+      "program_id": "FD004",
+      "program_name": "Take Less, Waste Less Campaign",
+      "full_description": "Recognizing that approximately 40% of food in the United States is wasted annually, UNH Dining launched the Take Less, Waste Less campaign to educate students and reduce food waste at its source. This comprehensive education and awareness program encourages students to be mindful of portion sizes and to only take what they will actually eat. The campaign includes multiple strategies: trayless dining (which research shows reduces food waste by 25-30%), the elimination of single-use straws, and the introduction of the colorful 'Wildcat Plate' which provides visual guidance for healthy portions and balanced meals. Through these combined efforts and ongoing education, UNH has achieved one of the lowest food waste rates in higher education at just 1.7 ounces per patron per meal.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Waste Reduction",
+      "status": "Active",
+      "implementation_strategies": {
+        "trayless_dining": "By removing trays from dining halls, students are naturally limited in how much food they can carry at once, encouraging multiple trips and reducing the likelihood of taking more than they can eat",
+        "wildcat_plate": "A specially designed plate with sections showing appropriate portions for different food groups, helping students make healthier choices while reducing waste",
+        "education_campaigns": "Regular messaging through table tents, digital displays, and social media reminding students about the environmental and economic impacts of food waste",
+        "strawless_operations": "Elimination of single-use straws unless specifically requested for accessibility needs",
+        "portion_awareness": "Serving utensils and signage designed to help students understand appropriate portion sizes"
+      },
+      "measurable_outcomes": {
+        "waste_reduction": "Achieved 1.7 ounces of waste per patron, significantly below the national average",
+        "behavioral_change": "Students report being more conscious of their food choices and waste generation",
+        "cost_savings": "Reduced food waste translates to lower food costs, allowing investment in higher quality and more sustainable options"
+      },
+      "educational_components": {
+        "awareness_messaging": "Information about global food waste statistics and environmental impacts",
+        "practical_tips": "Guidance on how to navigate the dining hall to minimize waste",
+        "nutritional_education": "Connection between appropriate portions, balanced nutrition, and waste reduction"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 5 at timestamp 3:15-3:45 discusses the campaign and the 1.7 ounce per plate waste achievement",
+        "https://www.unh.edu/dining/sustainability/sustainable-efforts - Details about waste reduction initiatives"
+      ]
+    },
+    {
+      "program_id": "FD005",
+      "program_name": "Fair Trade Campus Certification",
+      "full_description": "UNH has achieved designation as a Fair Trade Campus, demonstrating its commitment to ethical sourcing and social justice in its food purchasing. The certification was the result of a two-year effort led by the undergraduate chapter of Net Impact (a student organization focused on using business for social good) in partnership with UNH Hospitality Services. The certification required meeting specific criteria including offering Fair Trade products at all dining locations, using Fair Trade products at major campus events, and conducting educational outreach about Fair Trade principles. Currently, UNH offers 14 different Fair Trade certified brands across campus, with 100% of coffee served being Fair Trade certified. This program ensures that farmers and workers in developing countries receive fair wages and work in safe conditions, while also promoting environmentally sustainable farming practices.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Ethical Sourcing",
+      "status": "Active",
+      "launch_date": "Certification achieved in 2021 after a two-year campaign",
+      "certification_process": {
+        "student_leadership": "The undergraduate Net Impact chapter researched requirements, gathered data on current Fair Trade offerings, and coordinated with campus departments to meet certification criteria",
+        "administrative_support": "Student Senate passed a resolution supporting Fair Trade, and UNH administration committed to maintaining Fair Trade purchasing",
+        "requirements_met": "The campaign required four outreach events per year, three offices or events committed to using Fair Trade products, two Fair Trade products offered at every dining outlet, and a formal Fair Trade Resolution"
+      },
+      "products_and_availability": {
+        "coffee": "100% of coffee served on campus is Fair Trade certified, available at all dining locations",
+        "tea": "Multiple Fair Trade tea options available at all venues",
+        "chocolate": "Fair Trade chocolate products available in dining halls and retail locations",
+        "other_products": "Bananas, sugar, and other Fair Trade items are incorporated into dining services"
+      },
+      "impact_and_education": {
+        "global_impact": "Fair Trade premiums paid on these products support community development projects in farming communities",
+        "farmer_benefits": "Ensures minimum prices for farmers regardless of market fluctuations, promoting economic stability",
+        "environmental_benefits": "Fair Trade standards promote sustainable farming practices and prohibit certain harmful pesticides",
+        "campus_education": "Regular events and campaigns educate the campus community about the importance of ethical purchasing"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 5 at timestamp 1:17-1:49 discusses Fair Trade certification and the 14 brands offered",
+        "https://www.unh.edu/sustainability/blog/2021/07/becoming-fair-trade-certified-campus - Detailed blog post about achieving Fair Trade Campus status"
+      ]
+    },
+    {
+      "program_id": "FD006",
+      "program_name": "Farm to UNH Student Agriculture Program",
+      "full_description": "The Farm to UNH initiative represents a unique hands-on learning opportunity where students enrolled in the Food Production Field Experience class spend two semesters learning sustainable agriculture while actually producing food for UNH's dining services. Students work in high tunnels (greenhouse-like structures) and fields located adjacent to the Fairchild Dairy Teaching and Research Center, growing a wide variety of crops from lettuce and tomatoes to edible flowers. This program produces over 3,000 pounds of fresh, locally-grown produce annually that goes directly to campus dining halls, restaurants, and catering services. The program serves multiple purposes: providing experiential education in sustainable agriculture, supplying the campus with ultra-local produce (zero food miles), and demonstrating the feasibility of institutional food production.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Campus Agriculture",
+      "status": "Active",
+      "educational_structure": {
+        "course_format": "Two-semester hands-on course where students learn all aspects of sustainable food production",
+        "practical_skills": "Students learn planting, cultivation, harvesting, pest management, and post-harvest handling",
+        "theoretical_knowledge": "Course covers soil science, plant biology, sustainable agriculture principles, and food systems",
+        "direct_application": "Students see their work directly impact campus dining, creating a tangible connection between agriculture and consumption"
+      },
+      "production_details": {
+        "annual_yield": "Over 3,000 pounds of produce grown annually",
+        "crop_diversity": "Wide variety including lettuce, spinach, tomatoes, peppers, squash, herbs, and edible flowers",
+        "growing_methods": "Sustainable practices including integrated pest management, crop rotation, and organic methods",
+        "season_extension": "High tunnels allow for extended growing season in New Hampshire's climate"
+      },
+      "campus_integration": {
+        "direct_supply": "All produce goes directly to UNH Dining Services for use in dining halls and restaurants",
+        "menu_featuring": "Chefs create special menu items featuring student-grown produce",
+        "educational_dining": "Signage in dining halls identifies student-grown items, creating awareness of campus food production"
+      },
+      "broader_impact": {
+        "model_program": "Demonstrates how institutions can produce their own food sustainably",
+        "student_outcomes": "Graduates often pursue careers in sustainable agriculture, food systems, or related fields",
+        "research_opportunities": "The growing spaces also serve as sites for agricultural research projects"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 5 at timestamp 2:03-2:37 describes students learning sustainable agriculture while producing food for dining services"
+      ]
+    },
+    {
+      "program_id": "FD007",
+      "program_name": "Waste Oil to Biodiesel Conversion",
+      "full_description": "UNH Dining has implemented a comprehensive waste oil collection system that transforms used cooking oil from all dining operations into biodiesel fuel. Instead of disposing of used fryer oil and other cooking oils as waste, these materials are collected in special storage systems and then processed into biodiesel. The resulting fuel is used to power farm equipment at UNH's research farms and to heat campus greenhouses, creating another closed-loop system where a waste product becomes a valuable resource. This program not only prevents improper disposal of cooking oil (which can cause serious problems in water treatment systems) but also reduces the university's reliance on petroleum-based fuels.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Waste Conversion",
+      "status": "Active",
+      "process_details": {
+        "collection": "Used cooking oil is collected from all three dining halls, the Dairy Bar, and catering operations in specialized containers",
+        "processing": "Two partner companies collect the waste oil and process it into biodiesel through a chemical process called transesterification",
+        "distribution": "The biodiesel is returned to UNH for use in farm equipment and heating systems",
+        "management": "UNH Dining manages the entire collection and delivery process, ensuring consistent oil recovery"
+      },
+      "environmental_benefits": {
+        "waste_diversion": "Prevents thousands of gallons of used oil from becoming waste requiring disposal",
+        "emissions_reduction": "Biodiesel burns cleaner than petroleum diesel, reducing greenhouse gas emissions",
+        "resource_conservation": "Reduces dependence on fossil fuels for farm operations and greenhouse heating",
+        "water_protection": "Prevents cooking oil from entering water systems where it can cause environmental damage"
+      },
+      "operational_integration": {
+        "farm_equipment": "Tractors and other farm equipment run on the biodiesel produced from dining hall oil",
+        "greenhouse_heating": "Campus greenhouses are heated using biodiesel, supporting year-round growing",
+        "closed_loop": "The farms and greenhouses that benefit from the biodiesel grow food for the dining halls"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 5 at timestamp 3:52-4:01 mentions the waste oil to biodiesel program",
+        "https://www.unh.edu/dining/sustainability/sustainable-efforts - Describes the waste oil collection and biodiesel conversion"
+      ]
+    },
+    {
+      "program_id": "FD008",
+      "program_name": "International Slow Food and Menus of Change Partnerships",
+      "full_description": "UNH holds the distinction of being the first university in the United States to sign the Agreement of Intention and Collaboration linked to the International Slow Food Principles in 2006. This agreement connects UNH to a worldwide network of universities committed to protecting agricultural biodiversity, supporting people's rights to food self-determination, and educating society about sustainable food systems. Additionally, UNH is a longstanding member of the Menus of Change initiative, which works to integrate optimal nutrition, public health, environmental stewardship, and social responsibility into food service operations. These partnerships guide UNH's approach to menu development, emphasizing plant-based options, seasonal foods, and dishes that are both healthy for people and sustainable for the planet.",
+      "category": "Food & Dining Systems",
+      "subcategory": "Global Partnerships",
+      "status": "Active",
+      "launch_date": "Slow Food agreement signed in 2006; Menus of Change membership ongoing",
+      "slow_food_principles": {
+        "biodiversity_protection": "UNH commits to protecting and promoting agricultural biodiversity through its purchasing and menu choices, supporting heritage varieties and traditional farming methods",
+        "food_sovereignty": "Supporting the rights of peoples and communities to define their own food and agriculture systems, including supporting local and regional food producers",
+        "education_mission": "Training the next generation of food service workers, farmers, and food system professionals in sustainable practices",
+        "global_network": "Participation in a worldwide network of universities sharing best practices and advancing sustainable food systems globally"
+      },
+      "menus_of_change_integration": {
+        "nutrition_focus": "Menus are designed to promote optimal nutrition, with emphasis on whole grains, fruits, vegetables, and plant proteins",
+        "public_health": "Food choices that support long-term health outcomes and reduce diet-related diseases",
+        "environmental_stewardship": "Menu planning that considers water use, carbon footprint, and ecological impact of food choices",
+        "culinary_innovation": "Chefs are encouraged to create delicious, appealing dishes that showcase sustainable ingredients"
+      },
+      "practical_implementation": {
+        "menu_development": "These principles guide daily menu planning, with increased plant-based options and seasonal offerings",
+        "purchasing_decisions": "Procurement prioritizes suppliers who align with Slow Food and sustainability principles",
+        "student_education": "Dining halls serve as living laboratories where students learn about sustainable food choices",
+        "chef_training": "Culinary staff receive ongoing training in sustainable cooking techniques and menu development"
+      },
+      "sources": [
+        "UNH Sustainability Video Series - Video 5 from timestamp 0:04-1:00 discusses being the first US university to sign the Slow Food agreement",
+        "https://www.unh.edu/dining/sustainability/sustainable-efforts - Mentions both partnerships"
+      ]
+    }
+  ],
+  "supporting_programs": {
+    "description": "These important food security and sustainability programs were mentioned in UNH sources but with limited operational details. They represent critical components of UNH's comprehensive approach to food system sustainability.",
+    "cats_cupboard": {
+      "program_name": "Cats' Cupboard Food Pantry",
+      "description": "A campus food pantry launched in 2022 to provide free supplemental food to students experiencing food insecurity. Located in the Memorial Union Building, the pantry offers non-perishable foods, fresh produce when available, and basic toiletries. The creation of this pantry was motivated by survey results showing that approximately 25% of UNH students experience some level of food insecurity.",
+      "key_statistics": "In the 2022-2023 academic year, Cats' Cupboard had 1,453 visits from students seeking food assistance",
+      "source": "UNH Sustainability Video Series - Video 7 at timestamp 1:27-1:43"
+    },
+    "swipe_it_forward": {
+      "program_name": "Swipe It Forward Meal Donation Program",
+      "description": "Created by UNH student Alana Davidson after her research revealed that 25% of surveyed students didn't know where their next meal would come from, this program allows students, faculty, staff, and community members to donate meal swipes that are then confidentially provided to food-insecure students. Students in need can simply swipe their ID cards at dining halls like any other student, maintaining dignity and privacy while accessing meals.",
+      "founder_story": "Alana Davidson conducted food insecurity research as part of a nutrition class project and was shocked by the extent of the problem on campus. She worked with administration to create this innovative solution that uses existing dining technology",
+      "donation_methods": "People can contribute through payroll deduction (for employees), direct financial gifts, or by donating unused meal swipes from their meal plans",
+      "source": "UNH Sustainability Video Series - Video 7 at timestamp 2:41-3:23"
+    },
+    "food_repurposing_project": {
+      "program_name": "Food Repurposing Project with Gather",
+      "description": "A collaboration between UNH's College of Life Sciences and Agriculture (COLSA), UNH Hospitality Services, and Gather (a Portsmouth-based nonprofit food pantry). Volunteers meet weekly in a teaching kitchen at UNH to prepare meals using food that would otherwise go to waste - including surplus from dining halls, rescued food from local grocery stores, and produce from campus gardens. The prepared meals are packaged in compostable containers and distributed through Gather's mobile markets and UNH's Cats' Cupboard.",
+      "innovation_origin": "The partnership between UNH and Gather was initially proposed through UNH's Social Venture Innovation Challenge, an annual competition where students propose solutions to sustainability problems",
+      "source": "UNH Sustainability Video Series - Video 7 at timestamp 3:34-4:14"
+    },
+    "zero_waste_stadium": {
+      "program_name": "Zero Waste Wildcat Stadium",
+      "description": "When UNH opened its new Wildcat Stadium in 2016, it was designed from the start to be a zero-waste facility. Everything sold at the stadium's concessions is either compostable or recyclable - there are no items that would go to a landfill. Food is served in compostable containers, beverages come in recyclable containers, and 'bin goalies' (student volunteers) help attendees properly sort their waste during events.",
+      "implementation": "The stadium uses compostable serviceware, has clearly marked waste stations for composting and recycling, and processes all compostable materials through UNH's existing composting program or through Agricycle Energy for biodigestion",
+      "source": "https://www.unh.edu/unhtoday/2016/09/waste-not-want-not"
+    }
+  },
+  "program_interconnections": {
+    "description": "UNH's food and dining sustainability programs are intentionally interconnected, creating multiple closed-loop systems and reinforcing each other's impact",
+    "examples": [
+      "Food waste from dining halls is composted at Kingman Farm, that compost fertilizes fields that grow produce for the dining halls",
+      "Waste cooking oil becomes biodiesel that powers the farm equipment used to grow food for campus",
+      "Student-grown produce from the Farm to UNH program is featured in dining halls that have achieved 4-star Green Restaurant certification",
+      "The Food Repurposing Project prevents waste while addressing food insecurity identified through the Swipe It Forward program research",
+      "Local sourcing initiatives support the same regional farmers who provide Fair Trade products to campus"
+    ]
+  },
+  "aggregated_impact": {
+    "description": "When viewed collectively, these programs demonstrate UNH's comprehensive approach to sustainable food systems",
+    "weekly_meal_service": "70,000 meals served per week across all dining facilities",
+    "annual_waste_diversion": "104 tons of food waste composted instead of landfilled",
+    "waste_efficiency": "Only 1.7 ounces of waste per plate, among the lowest in higher education",
+    "local_economic_support": "20-25% of food budget spent within 250 miles, supporting regional agriculture",
+    "campus_food_production": "Over 3,000 pounds of produce grown on campus annually",
+    "ethical_sourcing": "100% Fair Trade coffee and 14 Fair Trade brands available",
+    "facility_recognition": "Only 4-star certified Green Restaurants in New Hampshire",
+    "food_security_support": "Over 1,400 student visits to food pantry, 25% of students identified as food insecure",
+    "educational_impact": "Thousands of students learn about sustainable food systems through these programs"
+  }
+}

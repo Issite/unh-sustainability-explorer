@@ -1,0 +1,289 @@
+{
+  "category": {
+    "name": "Energy & Climate",
+    "description": "The University of New Hampshire has demonstrated national leadership in renewable energy and climate action for over 25 years. As one of the first universities to measure its carbon footprint and develop a comprehensive climate action plan, UNH has pioneered innovative approaches including the nation's first university landfill gas-to-energy project (EcoLine), a biomass heating system, and an aggressive emissions reduction target that exceeds international standards. Through strategic investments in renewable energy, energy efficiency, and sustainable infrastructure, UNH has transformed its campus into a living laboratory for climate solutions.",
+    "total_programs": 8,
+    "last_updated": "2025-11-23",
+    "data_sources": "This dataset was compiled from official UNH websites including www.unh.edu/sustainability and official UNH reports"
+  },
+  "programs": [
+    {
+      "program_id": "EC001",
+      "program_name": "EcoLine Landfill Gas-to-Energy Project",
+      "full_description": "EcoLine is a groundbreaking 12.7-mile underground pipeline that delivers purified methane gas from Waste Management's Turnkey Recycling and Environmental Enterprise (TREE) landfill facility in Rochester to UNH's Durham campus. Launched in May 2009, UNH became the first university in the nation to use landfill gas as its primary fuel source. The naturally occurring by-product of landfill decomposition is collected via a state-of-the-art collection system consisting of more than 300 extraction wells and miles of collection pipes. After the gas is purified and compressed at a UNH processing plant at TREE, it travels through the pipeline to UNH's cogeneration plant where it replaces commercial natural gas. This $49 million internally-funded project demonstrates both environmental and fiscal responsibility.",
+      "category": "Energy & Climate",
+      "subcategory": "Renewable Energy",
+      "status": "Active",
+      "launch_date": "May 2009 - Construction began in 2007",
+      "how_it_works": {
+        "step_1": "Landfill gas is collected from over 300 extraction wells at the Rochester landfill as organic waste naturally decomposes",
+        "step_2": "The raw gas undergoes multi-step processing including compression, dehydration, VOC removal, and carbon dioxide removal",
+        "step_3": "Purified gas travels through a 12.7-mile pipeline buried 4 feet underground along Rochester roads, the Spaulding Turnpike, and Pan Am Railway right-of-way",
+        "step_4": "Gas arrives at UNH's cogeneration plant where it replaces commercial natural gas as the primary fuel",
+        "step_5": "The cogeneration plant produces both electricity and heat for campus buildings",
+        "step_6": "Waste heat from electricity production is captured and used to heat buildings, maximizing efficiency"
+      },
+      "key_metrics": {
+        "energy_provision": "Provides up to 85% of campus energy when fully operational",
+        "project_cost": "$49 million, all internally funded",
+        "payback_period": "Anticipated payback within 10 years of the project",
+        "pipeline_length": "12.7 miles of underground pipeline",
+        "collection_wells": "Over 300 extraction wells at the landfill"
+      },
+      "environmental_benefits": {
+        "methane_capture": "Prevents methane, a greenhouse gas 25 times more potent than CO2, from escaping the landfill into the atmosphere",
+        "renewable_source": "Uses renewable, carbon-neutral landfill gas instead of fossil fuel natural gas",
+        "energy_security": "Provides energy security and price stability for the campus",
+        "regional_impact": "Helps New Hampshire and the region meet renewable energy and climate goals"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/ecoline - Official UNH EcoLine project page",
+        "https://www.unh.edu/unhtoday/news/release/2010/01/19/unhs-ecolinetm-project-honored-epa - EPA Project of the Year recognition"
+      ]
+    },
+    {
+      "program_id": "EC002",
+      "program_name": "Combined Heat and Power (Cogeneration) Plant",
+      "full_description": "UNH's combined heat and power facility, or cogeneration (cogen) plant, went online in 2006 as the primary source of heat and electricity for the six-million-plus square foot Durham campus. The facility was originally designed to produce only power, but UNH invested in making it a cogen facility to increase energy efficiency, cut costs, and improve environmental performance. The cogen plant is much more efficient because it retains waste heat normally lost during the production of electricity and instead uses this energy to heat buildings, in turn reducing sulfur dioxide and nitrous oxide emissions. Since 2009, the plant has been fueled primarily by processed landfill gas from the EcoLine project, making UNH a national leader in renewable energy.",
+      "category": "Energy & Climate",
+      "subcategory": "Energy Infrastructure",
+      "status": "Active",
+      "launch_date": "2006",
+      "how_it_works": {
+        "primary_function": "Generates electricity using landfill gas as the primary fuel source",
+        "heat_recovery": "Captures waste heat normally lost during electricity production",
+        "distribution": "Uses captured heat to produce steam for heating campus buildings",
+        "summer_cooling": "In summer months, waste steam powers three absorption chillers to produce chilled water for cooling buildings",
+        "grid_connection": "Surplus electricity is sold back to the New England power grid",
+        "backup_system": "Can switch to natural gas when landfill gas supply is insufficient"
+      },
+      "key_metrics": {
+        "campus_coverage": "Primary source of heat and electricity for 6+ million square foot Durham campus",
+        "project_cost": "$28 million including chilled water plant, all self-financed",
+        "payback_period": "Anticipated payback within 20 years",
+        "emissions_reduction": "21% reduction in greenhouse gas emissions in first year (2006)",
+        "efficiency_gain": "Combined heat and power technology significantly increases fuel efficiency"
+      },
+      "environmental_benefits": {
+        "reduced_emissions": "Reduces sulfur dioxide and nitrous oxide emissions",
+        "efficiency_improvement": "Much higher efficiency than separate heat and power generation",
+        "renewable_fuel": "Primarily powered by renewable landfill gas since 2009",
+        "waste_heat_utilization": "Prevents waste of thermal energy from electricity generation"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/campus-initiatives/energy - Official UNH energy initiatives page"
+      ]
+    },
+    {
+      "program_id": "EC003",
+      "program_name": "WildCAP Climate Action Plan",
+      "full_description": "WildCAP is UNH's comprehensive climate action plan that outlines how the university will achieve carbon neutrality and secure its leadership position in climate protection. First published in 2009 and updated in 2014 and 2021, WildCAP sets aggressive emissions reduction targets that exceed both national and international standards. UNH was one of the Charter Signatories to the Climate Commitment in 2006, committing to carbon neutrality and requiring the university to track and publicly report its carbon footprint. The plan is written and implemented by the UNH Energy Task Force with input from the campus community. UNH achieved its 2020 goal of 50% emissions reduction three years early in 2017.",
+      "category": "Energy & Climate",
+      "subcategory": "Climate Strategy",
+      "status": "Active",
+      "launch_date": "2009 (original), updated 2014 and 2021",
+      "implementation_strategy": {
+        "governance": "Managed by the Energy Task Force comprised of administrators, faculty, staff and students",
+        "tracking": "Regular carbon footprint updates reported to Second Nature",
+        "scope": "Addresses Scope 1 (direct) and Scope 2 (purchased electricity) emissions",
+        "verification": "Uses SIMAP platform for rigorous carbon accounting",
+        "reporting": "Publicly reports progress through STARS and other platforms"
+      },
+      "key_metrics": {
+        "2020_target": "50% reduction from 2001 levels - ACHIEVED in 2017 (3 years early)",
+        "2030_target": "75% reduction from 2010 levels for Scope 1 and 2 emissions",
+        "2050_target": "80% reduction from baseline",
+        "2100_target": "Carbon neutrality",
+        "actual_achievement": "51% reduction achieved by FY2017",
+        "comparison": "More aggressive than Paris Agreement targets of 26-28% reduction"
+      },
+      "strategic_components": {
+        "renewable_energy": "Transition to renewable sources like landfill gas, biomass, and purchased renewables",
+        "energy_efficiency": "Systematic efficiency improvements across campus",
+        "behavioral_change": "Energy awareness programs and challenges",
+        "infrastructure": "Investment in efficient buildings and systems",
+        "transportation": "Reducing emissions from fleet and commuting"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/operations/air-climate - Official climate and emissions page",
+        "https://www.unh.edu/unhtoday/2017/08/carbon-neutral-future - Article about WildCAP achievements"
+      ]
+    },
+    {
+      "program_id": "EC004",
+      "program_name": "Energy Efficiency Fund",
+      "full_description": "Launched in 2009 with a $650,000 grant from the American Recovery and Reinvestment Act (ARRA), UNH's Energy Efficiency Fund (EEF) is a revolving fund that invests in energy efficiency improvements across campus. The fund operates on a unique model where savings from energy efficiency projects are captured through a Systems Benefit Charge included in utility costs charged to campus units, which replenishes the fund for future investments. This self-sustaining approach has generated over $1 million in energy savings returns while reducing carbon emissions. The Energy Task Force approves projects targeting an average five-year payback period.",
+      "category": "Energy & Climate",
+      "subcategory": "Energy Efficiency",
+      "status": "Active",
+      "launch_date": "2009",
+      "how_it_works": {
+        "funding_model": "Revolving fund where energy savings replenish the capital for new projects",
+        "measurement": "Savings estimated using International Performance Measurement and Verification Protocol",
+        "cost_recovery": "Systems Benefit Charge on campus utility bills captures savings value",
+        "project_selection": "Energy Task Force approves projects with 5-year average payback",
+        "reinvestment": "100% of quantified energy savings invested into new efficiency initiatives"
+      },
+      "key_metrics": {
+        "initial_funding": "$650,000 ARRA grant in 2009",
+        "total_savings": "Over $1,000,000 in energy savings returns",
+        "target_payback": "Average 5-year payback on funded projects",
+        "investment_cycle": "Continuous reinvestment of savings into new projects"
+      },
+      "funded_projects": {
+        "lighting": "Efficient lighting retrofits across campus",
+        "controls": "Digital lighting controls in main library",
+        "insulation": "Insulating steam distribution piping",
+        "ventilation": "Lab ventilation system upgrades in engineering building",
+        "hvac": "HVAC system improvements and retro-commissioning",
+        "cogeneration": "Updated equipment in UNH's cogeneration plant"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/campus-initiatives/energy - Energy Efficiency Fund description"
+      ]
+    },
+    {
+      "program_id": "EC005",
+      "program_name": "Northwest Biomass Heating Plant",
+      "full_description": "Completed in October 2018, UNH's Northwest Heating Plant features the university's first large-scale biomass boiler system, providing heat and hot water to five buildings totaling over 100,000 square feet and 10 greenhouses in the Thompson School neighborhood. The plant utilizes semi-dry woodchips, an innovative biomass fuel widely used in Europe but just beginning adoption in the United States - UNH is the first higher education institution in the U.S. to use this technology. The 2.45 million BTU/hour Viessmann Vitoflex boiler employs gasification technology and oxygen sensor-based combustion controls, making it one of the cleanest burning wood chip systems available. The project includes a 45-ton capacity storage silo and underground pipes creating a small district heating system.",
+      "category": "Energy & Climate",
+      "subcategory": "Renewable Energy",
+      "status": "Active",
+      "launch_date": "October 2018",
+      "how_it_works": {
+        "fuel_source": "Uses locally sourced semi-dry woodchips from New Hampshire forests",
+        "combustion": "Gasification technology with oxygen sensor-based controls for clean burning",
+        "distribution": "Underground pipes deliver hot water to connected buildings",
+        "buildings_served": "Putnam Hall, Barton Hall, Cole Hall, Veterinary Diagnostic Lab, and 10 MacFarlane greenhouses",
+        "backup_system": "Two LP gas boilers provide backup heating capacity",
+        "delivery": "Woodchips delivered by blower truck through 5-inch hose into storage silo"
+      },
+      "key_metrics": {
+        "heating_capacity": "2.45 million BTU/hour output",
+        "area_served": "Over 100,000 square feet of academic and research space",
+        "storage_capacity": "45-ton vertical storage silo",
+        "fuel_equivalence": "45 tons of chips equals heat value of 4,300 gallons of fuel oil",
+        "recognition": "Recipient of APPA's 2020 Sustainability Innovation Award"
+      },
+      "environmental_benefits": {
+        "carbon_neutral": "Woodchips are near carbon-neutral renewable fuel",
+        "local_economy": "Fuel dollars stay in New Hampshire, supporting local economy",
+        "reduced_emissions": "Cleaner burning than oil or propane alternatives",
+        "sustainable_forestry": "Supports sustainable forest management practices"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/campus-initiatives/energy - Northwest Heat Plant description",
+        "https://www.unh.edu/unhtoday/2019/03/burn-baby-burn - Article about biomass boiler completion"
+      ]
+    },
+    {
+      "program_id": "EC006",
+      "program_name": "Renewable Energy Purchasing",
+      "full_description": "In addition to generating renewable energy on campus, UNH has committed to purchasing renewable electricity from off-site sources to meet its climate goals. Starting in 2015, UNH partnered with Community Hydro to purchase approximately 20% of its electricity needs. By 2016, the university arranged to ensure that 80-100% of purchased electricity comes from renewable sources including small New Hampshire-based hydro facilities, solar, wind, and biomass. In 2017, UNH began investing in unbundled Renewable Energy Certificates (RECs) from wind farms in Texas and the Great Plains, supporting clean energy development nationally while working toward carbon neutrality.",
+      "category": "Energy & Climate",
+      "subcategory": "Renewable Energy",
+      "status": "Active",
+      "launch_date": "2015",
+      "procurement_strategy": {
+        "local_priority": "Preference for New Hampshire-based renewable sources",
+        "diverse_sources": "Mix of hydro, solar, wind, and biomass",
+        "rec_purchases": "Green-E certified RECs from wind farms",
+        "partnership_model": "Direct partnerships with renewable energy providers",
+        "market_impact": "Helps drive down costs for clean energy projects nationally"
+      },
+      "key_metrics": {
+        "initial_purchase": "20% of electricity from Community Hydro starting 2015",
+        "current_target": "80-100% of purchased electricity from renewable sources",
+        "rec_source": "Unbundled RECs from Texas and Great Plains wind farms",
+        "self_generation": "100% of campus energy use self-generated (sold/purchased separately)"
+      },
+      "market_transformation": {
+        "price_signals": "REC purchases help make renewable projects economically viable",
+        "industry_scaling": "Supports growth of renewable energy industry",
+        "regional_impact": "Supports small New Hampshire renewable facilities",
+        "carbon_displacement": "Wind power displaces carbon-intensive generation in other regions"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/campus-initiatives/energy - Renewable energy purchasing details"
+      ]
+    },
+    {
+      "program_id": "EC007",
+      "program_name": "Energy Task Force",
+      "full_description": "Created in 2005, the UNH Energy Task Force (ETF) serves in an advisory capacity to the UNH President and makes recommendations on the full range of issues related to climate change and energy. Chaired by the Associate Vice President for Facilities and coordinated by the UNH Sustainability Institute and UNH Facilities, the ETF is comprised of administrators, faculty, staff, and students from across campus. Initially formed to develop ways to reduce energy consumption in response to rising energy prices, its mission broadened to include energy generation, demand management, efficiency and conservation, greenhouse gas mitigation policy, participation in energy and carbon markets, campus adaptation planning, and curriculum, research and outreach opportunities.",
+      "category": "Energy & Climate",
+      "subcategory": "Governance",
+      "status": "Active",
+      "launch_date": "2005",
+      "responsibilities": {
+        "strategic_planning": "Develop and update WildCAP climate action plan",
+        "project_approval": "Review and approve Energy Efficiency Fund projects",
+        "policy_development": "Create systematic and integrated energy policies",
+        "monitoring": "Track progress on emissions reduction goals",
+        "education": "Promote curricular, research and engagement programs on energy and climate",
+        "adaptation": "Plan for climate change impacts on campus"
+      },
+      "key_metrics": {
+        "years_active": "Operating since 2005",
+        "wildcap_versions": "Three major climate plan updates (2009, 2014, 2021)",
+        "membership": "Cross-campus representation including students",
+        "meeting_frequency": "Regular meetings throughout academic year"
+      },
+      "achievements": {
+        "emissions_reduction": "Guided UNH to 51% emissions reduction by 2017",
+        "infrastructure": "Oversaw EcoLine and cogeneration plant development",
+        "fund_establishment": "Created Energy Efficiency Fund model",
+        "policy_integration": "Integrated sustainability into campus planning"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/about/task-forces - Task Force information"
+      ]
+    },
+    {
+      "program_id": "EC008",
+      "program_name": "SIMAP Carbon and Nitrogen Accounting Platform",
+      "full_description": "UNH developed and hosts SIMAP (Sustainability Indicator Management and Analysis Platform), a rigorous, research-based carbon and nitrogen accounting platform now used by over 500 universities and colleges globally. Building on a carbon calculator tool developed at UNH in 2001, SIMAP helps organizations track, analyze, and improve campus-wide sustainability. The platform enables institutions to measure their carbon footprint, track progress toward climate goals, and benchmark against peers. UNH was one of the first campuses in the world to estimate its contribution to global climate change and continues to use SIMAP for its own carbon management. The university also offers a Certificate Program in Carbon Footprinting to help others learn this valuable skill.",
+      "category": "Energy & Climate",
+      "subcategory": "Measurement & Reporting",
+      "status": "Active",
+      "launch_date": "2001 (original calculator), 2017 (SIMAP platform)",
+      "platform_capabilities": {
+        "carbon_tracking": "Comprehensive greenhouse gas emissions inventory",
+        "nitrogen_footprint": "Unique capability to track nitrogen pollution",
+        "benchmarking": "Compare performance with peer institutions",
+        "reporting": "Generate reports for Second Nature and other platforms",
+        "scenario_planning": "Model impact of different reduction strategies"
+      },
+      "key_metrics": {
+        "global_users": "Over 500 universities and colleges worldwide",
+        "development_history": "Built on tool originally created in 2001",
+        "nitrogen_tracking": "UNH among first to track nitrogen footprint (186 metric tons in baseline)",
+        "certificate_program": "Training offered in carbon footprinting skills"
+      },
+      "impact": {
+        "standardization": "Creates common framework for higher education carbon accounting",
+        "transparency": "Enables public reporting of climate progress",
+        "knowledge_transfer": "Spreads UNH's expertise globally",
+        "workforce_development": "Trains professionals in carbon management"
+      },
+      "sources": [
+        "https://unhsimap.org/public/institution/6 - UNH SIMAP profile",
+        "https://www.unh.edu/sustainability/operations/air-climate - Carbon accounting information"
+      ]
+    }
+  ],
+  "aggregated_impact": {
+    "emissions_reduction": "51% reduction in greenhouse gas emissions achieved by 2017, exceeding 2020 target",
+    "renewable_energy": "85% of campus energy from renewable landfill gas when fully operational",
+    "energy_efficiency": "Over $1 million in savings from Energy Efficiency Fund investments",
+    "carbon_goal_2030": "75% emissions reduction target from 2010 levels",
+    "self_generation": "100% of energy use self-generated on campus",
+    "global_impact": "SIMAP platform used by 500+ institutions worldwide"
+  },
+  "interconnections": {
+    "integrated_system": "EcoLine provides fuel for cogeneration plant, which produces both electricity and heat",
+    "financial_model": "Energy Efficiency Fund savings and REC sales fund additional sustainability projects",
+    "governance_structure": "Energy Task Force coordinates all energy and climate initiatives",
+    "measurement_foundation": "SIMAP platform enables tracking and verification of all climate progress"
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "category": "Academics & Research",
+  "last_updated": "2025-11-23",
+  "data_source": "UNH official academic catalogs, sustainability institute pages, and research program websites",
+  "programs": [
+    {
+      "program_id": "AR001",
+      "program_name": "Sustainability Dual Major",
+      "description": "One of the only universities in the country to offer a dual major in sustainability, allowing students to pair sustainability coursework with any primary major. This interdisciplinary program develops knowledge and skills to promote human wellbeing and ecosystem health at local and global levels.",
+      "category": "Academics & Research",
+      "subcategory": "Academic Programs",
+      "status": "Active",
+      "program_structure": {
+        "total_credits": "32 credits",
+        "core_courses": "12 credits including SUST 401, SUST 501, SUST 750",
+        "elective_courses": "20 credits with at least one from natural & biological sciences and one from social science & humanities",
+        "capstone": "SUST 750 team-based sustainability capstone project"
+      },
+      "eligibility": {
+        "gpa_requirement": "2.5 or above",
+        "major_requirement": "Must have declared primary major",
+        "open_to": "All 4-year majors across any UNH college"
+      },
+      "learning_outcomes": [
+        "Analyze interconnections among environmental, social, and economic aspects of complex systems",
+        "Navigate diverse values, interests, and types of knowledge in sustainability challenges",
+        "Address power imbalances and promote social justice",
+        "Work across multiple disciplines to solve sustainability challenges",
+        "Apply disciplinary expertise within interdisciplinary teams"
+      ],
+      "special_features": {
+        "new_england_tuition_break": "Students from CT, MA, ME, RI may qualify for ~$9,000/year discount",
+        "petition_process": "Students can petition to have sustainability-related courses count as electives",
+        "study_abroad": "Up to 3 courses from study abroad programs can count as electives"
+      },
+      "related_programs": ["AR002", "AR003", "AR004", "AR005"],
+      "sources": [
+        "colsa.unh.edu/natural-resources-environment/program/sustainability-dual-major",
+        "www.unh.edu/sustainability/program/sustainability-dual-major",
+        "catalog.unh.edu"
+      ]
+    },
+    {
+      "program_id": "AR002",
+      "program_name": "Environmental Conservation and Sustainability Major (B.S.)",
+      "description": "Bachelor of Science degree providing a foundation of knowledge and skills emphasizing integration and critical thinking in environmental conservation and sustainability, with flexibility to pursue interests within the complex field.",
+      "category": "Academics & Research",
+      "subcategory": "Academic Programs",
+      "status": "Active",
+      "degree_type": "Bachelor of Science",
+      "curriculum_features": {
+        "core_requirements": "Foundation in biology, ecology, physical and social science, tools and skills",
+        "focus_area": "Student-designed focus based on ecological system or natural resource",
+        "practicum_experience": "Required practical experience reflecting interests and goals",
+        "capstone_options": "Critical Issues seminar, Leadership for Sustainability, or NR 663 Applied Directed Research"
+      },
+      "international_opportunities": [
+        "UNH EcoQuest program in New Zealand",
+        "NR 663 Applied Directed Research in New Zealand"
+      ],
+      "career_preparation": "Graduates become sustainability advocates and leaders for constructive change with skills to solve real-world problems while working collaboratively with diverse interest groups",
+      "related_programs": ["AR001", "AR003", "AR007"],
+      "sources": [
+        "colsa.unh.edu/natural-resources-environment/program/bs/environmental-conservation-sustainability-major",
+        "catalog.unh.edu/undergraduate/life-sciences-agriculture/programs-study/environmental-conservation-sustainability/"
+      ]
+    },
+    {
+      "program_id": "AR003",
+      "program_name": "Environmental Conservation and Sustainability Minor",
+      "description": "Minor allowing students from diverse majors across all UNH colleges to incorporate theory and practice of sustainable resource use into their 4-year baccalaureate studies.",
+      "category": "Academics & Research",
+      "subcategory": "Academic Programs",
+      "status": "Active",
+      "requirements": {
+        "total_credits": "20 credits (5 courses)",
+        "grade_requirement": "C- or better in all courses",
+        "introductory_courses": "Required courses in both conservation and sustainability"
+      },
+      "target_audience": "Complements majors in agriculture, business, natural resources, zoology, and wide range of other subjects",
+      "student_outcomes": "Environmental citizens, sustainability advocates and leaders for constructive change equipped with knowledge and skills to solve real-world problems",
+      "special_features": {
+        "ecoquest_integration": "Students in EcoQuest Study Abroad Program can apply courses to the minor",
+        "research_opportunities": "Access to undergraduate research opportunity programs"
+      },
+      "related_programs": ["AR001", "AR002"],
+      "sources": [
+        "colsa.unh.edu/natural-resources-environment/program/minor/environmental-conservation-sustainability",
+        "catalog.unh.edu/undergraduate/life-sciences-agriculture/programs-study/environmental-conservation-sustainability/"
+      ]
+    },
+    {
+      "program_id": "AR004",
+      "program_name": "Sustainable Energy Minor",
+      "description": "Interdisciplinary minor providing flexibility and focus for students to expand exposure to sustainable energy within the context of their own major, matching the developing field with needed skills.",
+      "category": "Academics & Research",
+      "subcategory": "Academic Programs",
+      "status": "Active",
+      "academic_coordinator": "Dr. Julia Novak Colwell, Department of Natural Resources and the Environment",
+      "focus_areas": [
+        "Renewable technologies",
+        "Energy engineering",
+        "Green building and development",
+        "Policy and economics innovations",
+        "Domestic energy systems"
+      ],
+      "requirements": {
+        "grade_minimum": "C- or better",
+        "pass_fail": "No pass/fail graded courses count",
+        "credit_overlap": "Up to 8 credits can satisfy both major and minor",
+        "substitutions": "Study-abroad course substitutes allowed with permission"
+      },
+      "career_relevance": "Prepares students for one of the fastest growing fields of employment while addressing climate change",
+      "complementary_majors": "Business, engineering, chemistry, environmental studies",
+      "related_programs": ["AR001", "AR002"],
+      "sources": [
+        "colsa.unh.edu/natural-resources-environment/program/minor/sustainable-energy",
+        "catalog.unh.edu/undergraduate/life-sciences-agriculture/programs-study/sustainable-energy/"
+      ]
+    },
+    {
+      "program_id": "AR005",
+      "program_name": "EcoGastronomy Dual Major",
+      "description": "First-of-its-kind dual major in the country integrating UNH strengths in sustainable agriculture, hospitality management, and nutrition. Emphasizes interdisciplinary, international, and experiential knowledge connecting all three fields.",
+      "category": "Academics & Research",
+      "subcategory": "Academic Programs",
+      "status": "Active",
+      "launch_date": "First university in US to offer this program",
+      "collaboration": "Partnership between College of Life Sciences and Agriculture, Peter T. Paul College of Business and Economics, and Sustainability Institute",
+      "unique_requirements": {
+        "study_abroad": "Mandatory semester in Ascoli Piceno, Italy (minimum 8 credits)",
+        "study_abroad_options": "Choice of spring, summer, or fall semester",
+        "nutr_686": "UNH-in-Italy Study Abroad variable credit course"
+      },
+      "learning_outcomes": [
+        "Understand interconnected nature of food system",
+        "Account for social, political, ethical, environmental, economic aspects",
+        "Explore vast food-system without disciplinary constraints"
+      ],
+      "financial_benefits": {
+        "new_england_tuition_break": "Residents of CT, MA, ME, RI, VT receive ~$9,000/year discount",
+        "automatic_qualification": "Discount applies when enrolled in EcoG Dual Major"
+      },
+      "career_paths": "Sommelier, chef, nutritionist, farm manager, food processing, marketing, organic certification, product development",
+      "related_programs": ["AR001"],
+      "sources": [
+        "paulcollege.unh.edu/hospitality-management/program/ecogastronomy",
+        "catalog.unh.edu/undergraduate/business-economics/programs-study/ecogastronomy/"
+      ]
+    },
+    {
+      "program_id": "AR006",
+      "program_name": "SIMAP Carbon and Nitrogen Accounting Platform",
+      "description": "Sustainability Indicator Management & Analysis Platform developed at UNH, used by over 500 institutions globally to track, analyze, and improve campus-wide sustainability through carbon and nitrogen footprint calculations.",
+      "category": "Academics & Research",
+      "subcategory": "Research Tools & Platforms",
+      "status": "Active",
+      "launch_date": "2017 (evolved from 2001 master's thesis)",
+      "development_history": {
+        "2001": "Original master's thesis at UNH",
+        "pre_2017": "Campus Carbon Calculator and Nitrogen Footprint Tool",
+        "2017": "SIMAP platform launched combining both tools",
+        "2023": "Scope 3 emissions capability added"
+      },
+      "key_features": [
+        "Only tool tracking both carbon and nitrogen footprints",
+        "Web-based platform with subscription tiers",
+        "Public Reporting Module for Climate Commitment signatories",
+        "Complete Scope 3 reporting based on WRI Protocol",
+        "20-year GWPs and biogenic updates",
+        "Certificate Program in Carbon Footprinting offered"
+      ],
+      "educational_integration": {
+        "carbon_clinic": "Students complete carbon footprint analyses for regional organizations",
+        "climate_action_clinic": "Teams work on environmental reporting skills",
+        "internship_opportunities": "SIMAP internships available"
+      },
+      "impact_metrics": {
+        "users": "500+ universities, colleges, and organizations worldwide",
+        "recognition": "2019 J. Brent Loy Innovators of the Year Award",
+        "partnership": "Strategic licensing with Second Nature nonprofit"
+      },
+      "related_programs": ["AR007", "AR010"],
+      "sources": [
+        "www.unh.edu/sustainability/research/carbon-nitrogen-accounting",
+        "unhsimap.org",
+        "www.unh.edu/unhtoday/2023/04/unh-sustainability-tool-simap-upgraded"
+      ]
+    },
+    {
+      "program_id": "AR007",
+      "program_name": "Sustainability Institute",
+      "description": "Gateway for all students to make impact on campus and in local communities through internships, fellowships, hands-on experiences and volunteering. Serves as catalyst, convener, and champion of sustainability ideas and actions across and beyond UNH.",
+      "category": "Academics & Research",
+      "subcategory": "Research & Engagement Centers",
+      "status": "Active",
+      "establishment": "Oldest endowed sustainability program in the US",
+      "mission": "Foster a culture of sustainability that permeates civic, professional, and personal lives of community members",
+      "leadership": {
+        "chief_sustainability_officer": "Dr. Fiona Wilson",
+        "executive_director": "Dr. Fiona Wilson, Sustainability Institute",
+        "affiliate_positions": "Clinical Associate Professor of Social Innovation, Paul College"
+      },
+      "key_initiatives": [
+        "Changemaker Collaborative programs",
+        "Sustainability Fellows program",
+        "Climate Solutions New England",
+        "Food Solutions New England",
+        "NH Food Alliance",
+        "New England Municipal Sustainability Network"
+      ],
+      "research_areas": [
+        "Carbon and nitrogen accounting",
+        "Climate adaptation and resilience",
+        "Sustainable food systems",
+        "Municipal sustainability",
+        "Environmental footprint tools"
+      ],
+      "professorships": {
+        "haas_professorship": "Thomas W. Haas Professorship in sustainable agriculture and food systems",
+        "lamprey_professorship": "Josephine A. Lamprey Professor of Climate and Sustainability"
+      },
+      "student_engagement": {
+        "courses": "Hundreds of sustainability-related courses",
+        "majors_minors": "Nearly 40 related majors/minors",
+        "programs": "Multiple fellowship and internship opportunities"
+      },
+      "related_programs": ["AR001", "AR006", "AR008", "AR009", "AR010"],
+      "sources": [
+        "www.unh.edu/sustainability/about",
+        "www.unh.edu/sustainability/si-research"
+      ]
+    },
+    {
+      "program_id": "AR008",
+      "program_name": "Changemaker Collaborative",
+      "description": "Partnership bringing together students, faculty, staff, businesses, non-profits and government agencies committed to advancing positive change. Supports next generation of skilled, courageous and confident leaders through real-world experiences.",
+      "category": "Academics & Research",
+      "subcategory": "Experiential Learning Programs",
+      "status": "Active",
+      "founding": "2015 (formerly Center for Social Innovation and Enterprise)",
+      "partnerships": "Joint venture of Paul College, Carsey School of Public Policy, and Sustainability Institute (joined 2019)",
+      "programs": {
+        "changemaker_fellowship": "First-year peer mentorship program with Changemaker Coaches",
+        "semester_in_city": "Full-semester 30-hour/week internships in Boston social sector (16 credits)",
+        "semester_for_impact": "Same structure as Semester in City but in New Hampshire with ~$2000 AmeriCorps award",
+        "sustainability_fellowship": "Full-time paid summer positions with local/regional partners",
+        "sustainability_internship": "Part-time paid positions during academic year",
+        "b_impact_clinic": "Credit-bearing program for business sustainability assessment",
+        "climate_action_clinic": "Teams complete carbon footprint analyses for organizations",
+        "international_changemaker_grant": "Funding for student teams working with international NGOs",
+        "social_venture_innovation_challenge": "Annual competition for sustainable business ideas with seed funding"
+      },
+      "educational_benefits": {
+        "credits": "Semester programs provide 16 credits",
+        "discovery": "Fulfills Social Sciences Discovery requirement",
+        "graduate_discount": "$5,000 education award for Carsey master's programs"
+      },
+      "impact_metrics": {
+        "students_served": "Over 1,000 students and alumni annually"
+      },
+      "related_programs": ["AR001", "AR007", "AR009"],
+      "sources": [
+        "carsey.unh.edu/academics/changemaker-collaborative",
+        "paulcollege.unh.edu/changemaker-collaborative",
+        "www.unh.edu/sustainability/changemakers"
+      ]
+    },
+    {
+      "program_id": "AR009",
+      "program_name": "Climate Solutions New England",
+      "description": "Research initiative providing climate data, assessments, and solutions for New England communities. Coordinates the New England Municipal Sustainability Network supporting local government climate action.",
+      "category": "Academics & Research",
+      "subcategory": "Research Initiatives",
+      "status": "Active",
+      "resources_provided": [
+        "Interactive New England Climate data map",
+        "Historical and future climate slides and grids",
+        "Climate fact sheets and annualized data",
+        "Climate assessments for communities"
+      ],
+      "nems_network": {
+        "established": "2010",
+        "purpose": "Enable local governments to develop effective sustainability actions, policies, and programs",
+        "membership": "20+ active member communities across New England",
+        "coordination": "UNH Sustainability Institute provides research and pairs members with Sustainability Fellows"
+      },
+      "research_publications": [
+        "Facilitating use of climate information in adaptation actions in small coastal communities",
+        "NH Coastal Flood Risk Summary guidance for scientific projections",
+        "Exploring human dynamics of adaptation to sea-level rise"
+      ],
+      "related_programs": ["AR007", "AR010"],
+      "sources": [
+        "www.unh.edu/sustainability/research/climate-solutions-new-england"
+      ]
+    },
+    {
+      "program_id": "AR010",
+      "program_name": "Food Solutions New England",
+      "description": "Regional network supported by UNH Sustainability Institute working to build a just, sustainable and resilient regional food system through policy advocacy, research, and collaborative initiatives.",
+      "category": "Academics & Research",
+      "subcategory": "Research Networks",
+      "status": "Active",
+      "coordination": "UNH Sustainability Institute serves as backbone organization",
+      "focus_areas": [
+        "Growing and sustaining local farms and fisheries",
+        "Securing healthy food access for all",
+        "Building climate resilience in food systems",
+        "Advocating for racial equity in communities",
+        "Developing equity competency models for food systems education"
+      ],
+      "policy_initiatives": {
+        "landscape_seascape_approach": "Cross-sector alliance for regional policy",
+        "campaign_for_climate_resilience": "Focus on climate-smart agriculture",
+        "usda_engagement": "Analysis of conservation and climate investments"
+      },
+      "research_outputs": [
+        "Towards an equity competency model for sustainable food systems education programs",
+        "Policy briefs and issue updates",
+        "Convenings with food system leaders and policymakers"
+      ],
+      "partnerships": [
+        "NH Food Alliance",
+        "NH Farm to School",
+        "New England Feeding New England",
+        "Wildlands, Woodlands, Farmlands & Communities"
+      ],
+      "related_programs": ["AR007", "AR009"],
+      "sources": [
+        "foodsolutionsne.org",
+        "www.unh.edu/sustainability/blog/2023/05/fsnes-visionary-policy-program"
+      ]
+    }
+  ]
+}

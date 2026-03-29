@@ -1,0 +1,227 @@
+{
+  "category": "Transportation",
+  "last_updated": "2025-11-23",
+  "data_source": "UNH official websites and sustainability pages",
+  "programs": [
+    {
+      "program_id": "TR001",
+      "program_name": "Wildcat Transit System",
+      "description": "New Hampshire's largest public transit system providing fixed-route bus service to Durham, Dover, Portsmouth, and Newmarket. The system operates as both a university commuter service and public transportation option.",
+      "category": "Transportation",
+      "subcategory": "Public Transit",
+      "status": "Active",
+      "launch_date": "Expanded service since 2008",
+      "key_features": [
+        "8 bus routes total including Campus Connector",
+        "Routes 3A/3B to Dover, 4A/4B to Portsmouth, 5 to Newmarket",
+        "Campus Connector is free for all riders",
+        "Off-campus routes free for UNH ID holders, $1.50 for public",
+        "All buses wheelchair accessible with bike racks",
+        "1.2 million passenger trips per year across 8 communities"
+      ],
+      "fleet_composition": {
+        "fuel_types": "CNG (compressed natural gas), B20 biodiesel, electric",
+        "vehicle_features": "CARB certified B20 diesel or CNG low-floor buses",
+        "bike_racks": "All buses equipped with external bike racks",
+        "accessibility": "100% wheelchair lift equipped"
+      },
+      "fare_structure": {
+        "campus_connector": "Free for all",
+        "off_campus_routes": "Free with UNH ID, $1.50 cash fare for public",
+        "pass_options": "3-month, 1-month, and 10-ride passes available",
+        "half_fare": "Seniors over 65 and passengers with disabilities"
+      },
+      "related_programs": ["TR002", "TR006"],
+      "sources": [
+        "www.unh.edu/transportation/buses-shuttles",
+        "www.unh.edu/sustainability/transportation"
+      ]
+    },
+    {
+      "program_id": "TR002",
+      "program_name": "Cat Trax Bike Share",
+      "description": "App-based bike share program providing 30 cruiser bikes for sustainable transportation across campus and Durham. Free for first hour for UNH and Durham community members.",
+      "category": "Transportation",
+      "subcategory": "Active Transportation",
+      "status": "Active",
+      "launch_date": "Fall 2022",
+      "program_history": "After 20+ years of attempts and multiple iterations since 2005, successfully launched with new app technology",
+      "key_metrics": {
+        "fleet_size": "30 cruiser bikes",
+        "members_2024": "530 members",
+        "rides_2023_2024": "3,942 rides",
+        "miles_ridden_2023_2024": "3,925 miles"
+      },
+      "operational_details": {
+        "app": "Movatic app for reservations",
+        "service_area": "UNH campus and Durham only",
+        "seasonal": "Operates during warmer months, closed in winter",
+        "pricing": "Free for first hour for students and community",
+        "bike_features": "Cruiser style with baskets, GPS tracking, Bluetooth unlock"
+      },
+      "partnerships": [
+        "UNH Sustainability Institute",
+        "Town of Durham",
+        "Oyster River Cycle and Sport (maintenance provider)"
+      ],
+      "funding_sources": [
+        "Student Activity Committee Fund (SAFC)",
+        "Transportation fee",
+        "UNH Parent Council grant ($2,700 in 2025)",
+        "Town of Durham support"
+      ],
+      "environmental_benefits": "Reduces carbon emissions, promotes active transportation, decreases single-occupancy vehicle use",
+      "related_programs": ["TR007"],
+      "sources": [
+        "www.unh.edu/sustainability/bikeshare",
+        "www.unh.edu/sustainability/blog/2022/10/cat-trax-student-intern",
+        "www.unh.edu/unhtoday/2022/09/ready-ride"
+      ]
+    },
+    {
+      "program_id": "TR003",
+      "program_name": "Electric Vehicle Fleet Initiative",
+      "description": "Integration of electric vehicles into UNH fleet operations, including multiple Nissan Leaf vehicles for departmental use and infrastructure development for campus-wide EV support.",
+      "category": "Transportation",
+      "subcategory": "Fleet Management",
+      "status": "Active",
+      "launch_date": "Recent fleet purchases",
+      "key_components": [
+        "Multiple Nissan Leaf vehicles in UNH fleet",
+        "Level 2 EV charging station installed 2015 with Town of Durham",
+        "2018 EV infrastructure development policy passed",
+        "Future grant and investment plans for expanded charging network"
+      ],
+      "related_programs": ["TR004", "TR006"],
+      "sources": [
+        "www.unh.edu/sustainability/transportation"
+      ]
+    },
+    {
+      "program_id": "TR004",
+      "program_name": "EcoCat Fleet Labeling Program",
+      "description": "Educational labeling system for UNH's alternative fuel and clean technology vehicles to raise awareness about environmental and economic benefits of sustainable transportation.",
+      "category": "Transportation",
+      "subcategory": "Fleet Management",
+      "status": "Active",
+      "launch_date": "2009",
+      "program_features": [
+        "Labels on all alternative fuel vehicles",
+        "Educational messaging about environmental benefits",
+        "Covers transit and non-transit vehicles",
+        "EcoCat calculator helps departments 'right size' vehicles"
+      ],
+      "fleet_improvements": {
+        "biodiesel_transition": "Fleet transitioned to low sulfur B20 biodiesel",
+        "vehicle_standards": "All new transit purchases since 2008 are CARB certified",
+        "alternative_fuels": "CNG, B20 biodiesel, electric vehicles"
+      },
+      "related_programs": ["TR001", "TR003"],
+      "sources": [
+        "www.unh.edu/sustainability/transportation"
+      ]
+    },
+    {
+      "program_id": "TR005",
+      "program_name": "ZipCar Partnership",
+      "description": "Car-sharing program providing 24/7 access to vehicles on campus for students, faculty, and staff ages 18+ and community members 21+. Includes gas, insurance, and maintenance.",
+      "category": "Transportation",
+      "subcategory": "Shared Mobility",
+      "status": "Active",
+      "vehicle_details": {
+        "fleet": "Two vehicles on campus",
+        "models": "Ford Focus and Honda Civic",
+        "location": "Maxcy parking lot"
+      },
+      "membership_structure": {
+        "annual_fee": "$25 for UNH members",
+        "hourly_rate": "Starting at $7.50 per hour",
+        "daily_rate": "$69 per day",
+        "included": "Gas, insurance, parking, 180 miles/day, roadside assistance"
+      },
+      "eligibility": {
+        "students_faculty_staff": "18 years and older",
+        "community_members": "21 years and older"
+      },
+      "related_programs": ["TR006"],
+      "sources": [
+        "www.unh.edu/health/about-us/transportation",
+        "www.zipcar.com/universities/university-of-new-hampshire"
+      ]
+    },
+    {
+      "program_id": "TR006",
+      "program_name": "Transportation Policy Committee",
+      "description": "Governing body taking a holistic approach to Transportation Demand Management, working to reduce single-occupancy vehicle use and maximize sustainable mobility options.",
+      "category": "Transportation",
+      "subcategory": "Governance & Policy",
+      "status": "Active",
+      "key_responsibilities": [
+        "Oversees Transportation Demand Management framework",
+        "Approves new transportation initiatives like Cat Trax",
+        "Coordinates with NHDOT and regional MPO",
+        "Sets policies for EV infrastructure development",
+        "Manages partnerships with Amtrak, ZipCar, and others"
+      ],
+      "strategic_goals": [
+        "Maximize mobility and accessibility",
+        "Climate protection framework",
+        "Health and safety prioritization",
+        "Cost-effectiveness",
+        "Equity and sustainability"
+      ],
+      "achievements": {
+        "grant_history": "Over 40 federal and state transportation awards totaling more than $23M",
+        "recent_grant": "Largest single transportation grant in 25 years received in 2022",
+        "stars_rating": "66% of total STARS points (4.63/7) vs AASHE average of 50.45%"
+      },
+      "related_programs": ["TR001", "TR002", "TR003", "TR004", "TR005", "TR007", "TR008"],
+      "sources": [
+        "www.unh.edu/sustainability/transportation"
+      ]
+    },
+    {
+      "program_id": "TR007",
+      "program_name": "Bicycle Infrastructure Expansion",
+      "description": "Ongoing development of bicycle lanes, parking facilities, and infrastructure to support cycling as a sustainable transportation option across campus and Durham.",
+      "category": "Transportation",
+      "subcategory": "Active Transportation",
+      "status": "Active",
+      "infrastructure_improvements": [
+        "Bike lanes on Main Street and College Road",
+        "Standardized bike racks across campus",
+        "Functional art bike racks",
+        "Shared lane markings",
+        "Staff/faculty bike share program for campus travel"
+      ],
+      "partnerships": [
+        "Town of Durham",
+        "NH Department of Transportation"
+      ],
+      "related_programs": ["TR002"],
+      "sources": [
+        "www.unh.edu/sustainability/transportation"
+      ]
+    },
+    {
+      "program_id": "TR008",
+      "program_name": "Remote Work and Flexible Arrangements",
+      "description": "Policies supporting remote and hybrid work arrangements to reduce commuting-related emissions and transportation demand.",
+      "category": "Transportation",
+      "subcategory": "Demand Management",
+      "status": "Active",
+      "launch_date": "Expanded during COVID-19 pandemic, continued post-2020",
+      "program_features": [
+        "Flexible Work Arrangement Policies",
+        "Form-based application process",
+        "Manager assessment and approval",
+        "Hybrid and full remote options available"
+      ],
+      "environmental_impact": "Reduces vehicle miles traveled, decreases parking demand, lowers commute-related emissions",
+      "related_programs": ["TR006"],
+      "sources": [
+        "www.unh.edu/sustainability/transportation"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "category": {
+    "name": "Waste & Recycling",
+    "description": "The University of New Hampshire pursues comprehensive waste reduction through innovative programs that emphasize reducing consumption, reusing materials, recycling, and composting. From the student-led Trash 2 Treasure program that has diverted nearly 200 tons from landfills to the zero-waste Wildcat Stadium, UNH demonstrates that waste reduction requires both infrastructure investments and community engagement. The university's single-stream recycling system, extensive composting program, and creative reuse initiatives work together to minimize environmental impact while educating the campus community about sustainable resource management.",
+    "total_programs": 8,
+    "last_updated": "2025-11-23",
+    "data_sources": "This dataset was compiled from official UNH websites including www.unh.edu/sustainability and UNH facilities documentation"
+  },
+  "programs": [
+    {
+      "program_id": "WR001",
+      "program_name": "Trash 2 Treasure (T2T)",
+      "full_description": "Trash 2 Treasure is a signature Sustainability Institute program powered by students with the mission of reducing unnecessary landfill waste and providing students with back-to-school savings. Started by students, T2T collects massive quantities of furniture and dorm items from students at the end of each school year and recycles or resells them at discounted prices at a huge campus yard sale the following fall. The program is supported by paid student Core Team members and volunteers. This social enterprise significantly reduces trash removal costs for the university while providing families with affordable back-to-school options during move-in weekend.",
+      "category": "Waste & Recycling",
+      "subcategory": "Reuse & Diversion",
+      "status": "Active",
+      "how_it_works": {
+        "collection_period": "Official collection runs from the first day of finals through the day after Commencement in May",
+        "drop_off_locations": "Every residence hall and UNH-owned housing complex has a drop-off location in the lobby or nearby lounge with signs and donation bins",
+        "daily_operations": "Locations are emptied at least once daily during collection period",
+        "accepted_items": "Everything that can be resold including furniture, electronics, textiles, school supplies, and dorm items",
+        "recycling_component": "Also recycles old textiles and broken electronics that cannot be resold",
+        "fall_sale": "Items are resold at discounted prices during fall move-in weekend, free and open to the public"
+      },
+      "key_metrics": {
+        "waste_diverted": "Nearly 200 tons diverted from landfills since inception (174+ tons documented)",
+        "student_savings": "Over half a million dollars saved by students in back-to-school expenses",
+        "annual_collection": "Massive quantities of furniture and dorm items collected each spring",
+        "volunteer_engagement": "Hundreds of dedicated volunteers make the program possible"
+      },
+      "program_impact": {
+        "cost_savings": "Significantly reduces trash removal costs for the university",
+        "community_benefit": "Provides affordable options for students and families",
+        "educational_value": "Engages students in hands-on sustainability leadership",
+        "partnerships": "Supported by Goodwill donations of bins and disposal services"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/trash-2-treasure - Official T2T program page",
+        "https://www.unh.edu/sustainability/waste - Waste management overview"
+      ]
+    },
+    {
+      "program_id": "WR002",
+      "program_name": "Single-Stream Recycling System",
+      "full_description": "In January 2013, UNH transitioned to a single-stream recycling system in cooperation with Waste Management, allowing all recyclables to be co-mingled in the same bin for collection. The system accepts plastics #1, #2 and #5, glass, aluminum and tin cans, cardboard and paper. The university has invested heavily in standardized signage and education to reduce contamination, including relabeling all 175+ outdoor dumpsters and over 10,000 indoor and outdoor receptacles. UNH departments actively educate the community to keep plastic bags, food, liquids and non-recyclables out of recycling bins to prevent contamination that could send entire loads to landfills.",
+      "category": "Waste & Recycling",
+      "subcategory": "Recycling",
+      "status": "Active",
+      "launch_date": "January 2013",
+      "system_components": {
+        "accepted_materials": "Plastics #1, #2 and #5, glass bottles and jars, aluminum and tin cans, cardboard, and paper",
+        "collection_method": "All recyclables go in same bin, sorting occurs off-site at materials recovery facility",
+        "infrastructure": "175+ outdoor dumpsters and over 10,000 indoor/outdoor receptacles with standardized graphics",
+        "contamination_prevention": "Extensive signage and education campaigns to eliminate plastic bags and food contamination"
+      },
+      "key_metrics": {
+        "transition_date": "January 2013 switch to single-stream from previous system",
+        "receptacles_labeled": "Over 10,000 indoor and outdoor bins with standardized labeling",
+        "outdoor_dumpsters": "175+ dumpsters with updated graphics",
+        "performance": "Recycling rates have improved marginally but underperforming compared to peer institutions"
+      },
+      "challenges": {
+        "contamination_issues": "Plastic bags are major contaminant that can invalidate entire dumpster loads",
+        "education_needs": "2013 waste audit showed inconsistent labeling and unclear messaging",
+        "misconceptions": "Some believe recyclables power campus through landfill gas, but plastics/glass don't decompose"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/waste - Recycling program details",
+        "https://www.unh.edu/facilities/resources/policies-information/single-stream-recycling - Single-stream policy"
+      ]
+    },
+    {
+      "program_id": "WR003",
+      "program_name": "Zero-Waste Stadium Initiative",
+      "full_description": "Wildcat Stadium, which opened in 2016 with capacity for 11,015 fans, operates as UNH's first zero-waste facility. Everything served in the stadium is either compostable or recyclable, with nothing from the facility going to landfills. This required eliminating prepackaged foods and drinks in favor of fresh preparations served in compostable or recyclable containers. During events, 'bin goalies' - members of student groups and volunteers - educate guests and ensure proper waste sorting. The stadium partners with Agricycle to turn food waste into renewable energy through biodigestion.",
+      "category": "Waste & Recycling",
+      "subcategory": "Zero Waste",
+      "status": "Active",
+      "launch_date": "September 2016 with stadium opening",
+      "operational_strategy": {
+        "service_ware": "All plates, cups, utensils and containers are either compostable or recyclable",
+        "food_service": "Eliminated prepackaged items in favor of fresh preparations",
+        "waste_stations": "Clearly marked bins for compost and recycling only, no trash bins",
+        "education": "Bin goalies stationed at waste stations during events to guide proper sorting",
+        "processing": "Food waste processed through Agricycle for renewable energy via biodigestion"
+      },
+      "key_metrics": {
+        "stadium_capacity": "11,015 seats",
+        "waste_diversion": "100% diversion from landfills - everything composted or recycled",
+        "opening_year": "2016 as part of new stadium construction"
+      },
+      "sources": [
+        "https://www.unh.edu/unhtoday/2016/09/waste-not-want-not - Zero waste stadium article",
+        "https://www.unh.edu/sustainability/waste - Campus waste initiatives"
+      ]
+    },
+    {
+      "program_id": "WR004",
+      "program_name": "Reusable Container Programs",
+      "full_description": "UNH Dining offers comprehensive reusable container programs to reduce waste from takeout meals. The primary program provides reusable to-go containers for a one-time $9 purchase at dining halls. Students can exchange used containers for clean ones or receive an exchange loop for later use at Holloway Commons, Philbrook Hall, Union Court, and the Dairy Bar. The university has also eliminated trays (going 'trayless') to reduce food waste and water usage, gone 'strawless' to reduce plastic waste, and offers discounts for customers who bring their own mugs. These initiatives are part of the broader 'Take Less, Waste Less' campaign.",
+      "category": "Waste & Recycling",
+      "subcategory": "Waste Reduction",
+      "status": "Active",
+      "program_components": {
+        "reusable_containers": "$9 one-time purchase for reusable to-go container with unlimited exchanges",
+        "exchange_locations": "Holloway Commons, Philbrook Hall, Union Court, and Dairy Bar",
+        "trayless_dining": "Eliminated trays to reduce food waste and water consumption",
+        "strawless_initiative": "Removed plastic straws from dining facilities",
+        "mug_discount": "Discount offered for customers bringing their own mugs ($0.25 mentioned in some sources)"
+      },
+      "key_metrics": {
+        "container_cost": "$9.00 one-time purchase",
+        "exchange_system": "Unlimited exchanges for clean containers",
+        "participating_locations": "4 dining locations on campus"
+      },
+      "environmental_benefits": {
+        "waste_reduction": "Eliminates thousands of disposable containers annually",
+        "water_conservation": "Trayless dining reduces water use for washing",
+        "behavior_change": "Encourages conscious consumption and waste reduction"
+      },
+      "sources": [
+        "https://www.unh.edu/dining/sustainability/meals-go - Meals to Go program details",
+        "https://www.unh.edu/sustainability/food-dining - Dining sustainability initiatives"
+      ]
+    },
+    {
+      "program_id": "WR005",
+      "program_name": "SEED Electronic Waste Program",
+      "full_description": "The Secure Electronic Equipment Disposal (SEED) program manages the responsible disposal of university-owned electronic equipment. The program transitioned to an ongoing collection model where requests can be submitted at any time. SEED ensures secure data destruction and proper recycling of electronics including computers, monitors, phones, and other devices. Collection drop-offs are conducted at the truck dock at 6 Leavitt Lane in Durham. The program is specifically for USNH-owned equipment, though emeriti faculty may dispose of clearly marked personal equipment. All devices go through detailed equipment inventory and secure data wiping processes.",
+      "category": "Waste & Recycling",
+      "subcategory": "Electronic Waste",
+      "status": "Active",
+      "collection_process": {
+        "submission": "Requests submitted through USNH Knowledgebase service page",
+        "approval": "Requests reviewed and approved by SEED team",
+        "scheduling": "Team contacts departments to schedule drop-off times",
+        "location": "Drop-offs at truck dock at 6 Leavitt Lane, Durham",
+        "data_security": "Secure data destruction for all devices with storage"
+      },
+      "accepted_items": {
+        "university_equipment": "All USNH-owned electronic equipment",
+        "emeriti_equipment": "Personal equipment from emeriti if clearly marked as personal",
+        "device_types": "Computers, monitors, phones, printers, and other electronics"
+      },
+      "sources": [
+        "https://www.usnh.edu/it/departments/help-desk-desktop-support/seed-electronics-disposal - SEED program details"
+      ]
+    },
+    {
+      "program_id": "WR006",
+      "program_name": "Hazardous Waste Management",
+      "full_description": "The Office of Environmental Health and Safety manages all regulated hazardous wastes in accordance with federal, state, and local regulations. EHS personnel provide technical assistance and guidance on proper handling, storage, and disposal of wastes generated from research, teaching, maintenance, and construction activities. The program covers chemical waste (regulated by NH Department of Environmental Services), universal waste (batteries, lamps, antifreeze, cathode ray tubes, pesticides, mercury devices), radioactive waste (regulated by NH Radiological Health Section), and biohazardous waste (managed per NHDES Solid Waste Rules). UNH has developed a comprehensive Hazardous Waste Management Plan and provides online training for waste generators.",
+      "category": "Waste & Recycling",
+      "subcategory": "Hazardous Materials",
+      "status": "Active",
+      "waste_categories": {
+        "chemical_waste": "Regulated under NHDES Env-Wm 110-1000 rules",
+        "universal_waste": "Batteries, lamps, antifreeze, CRTs, pesticides, mercury devices under NHDES Env-Wm 1100",
+        "radioactive_waste": "Regulated by NH Radiological Health Section under NRC authorization",
+        "biohazardous_waste": "Managed per NHDES Solid Waste Rules Env-Sw 904 for infectious waste"
+      },
+      "program_services": {
+        "technical_assistance": "Guidance on proper handling, storage, and disposal",
+        "training": "Online Hazardous Waste Management Training for generators",
+        "compliance": "Ensures adherence to all federal, state, and local regulations",
+        "documentation": "Satellite Accumulation Area requirements and management plans"
+      },
+      "sources": [
+        "https://www.unh.edu/research/research/complianceehs/environmental-health-safety/hazardous-materials-management/hazardous-waste-management - Hazardous waste program overview"
+      ]
+    },
+    {
+      "program_id": "WR007",
+      "program_name": "Campus-Wide Zero Waste Events",
+      "full_description": "UNH has expanded its zero-waste approach beyond Wildcat Stadium to include University Day and other campus-wide events. These events utilize only compostable or recyclable service ware and implement comprehensive waste sorting stations with clear signage. The university works to ensure all materials used at these events can be diverted from landfills through composting or recycling. This includes partnering with vendors to eliminate non-compostable packaging and training event staff and volunteers on proper waste management procedures.",
+      "category": "Waste & Recycling",
+      "subcategory": "Zero Waste",
+      "status": "Active",
+      "event_components": {
+        "university_day": "Annual campus-wide celebration operates as zero waste",
+        "service_ware": "All plates, cups, and utensils are compostable or recyclable",
+        "vendor_requirements": "Partners must use approved compostable or recyclable packaging",
+        "waste_stations": "Clearly marked sorting stations with composting and recycling only"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/waste - Zero waste events mentioned"
+      ]
+    },
+    {
+      "program_id": "WR008",
+      "program_name": "E-Waste Collection Drives",
+      "full_description": "UNH conducts periodic electronic waste collection drives in partnership with the Sustainability Institute, ET&S, and Basic Needs program. These drives collect unwanted electronics from the campus community to refresh and recycle them responsibly. The most recent documented drive in April 2024 collected laptops, tablets, phones, cords, hard drives, TVs, monitors, printers, and keyboards at drop-off locations in MUB, Dimond Library, and residence halls. Laptops meeting refresh criteria are wiped of data and provided to students through the Laptop Loaner program. Other items are recycled through certified partners like CoreTek, with resale proceeds benefiting student support programs.",
+      "category": "Waste & Recycling",
+      "subcategory": "Electronic Waste",
+      "status": "Periodic",
+      "collection_details": {
+        "frequency": "Periodic drives, most recent in April 2024",
+        "locations": "MUB (entrance to HoCo and Mail Center), Dimond Library (IT Help Desk), Residence Halls",
+        "accepted_items": "Laptops, tablets, phones, cords, hard drives, TVs, monitors, printers, keyboards",
+        "data_security": "Certified partners securely wipe all data from devices"
+      },
+      "program_benefits": {
+        "laptop_loaner_support": "Refreshed laptops provided to students in need",
+        "revenue_generation": "Resale proceeds support student programs",
+        "environmental_protection": "Keeps toxic materials out of landfills",
+        "resource_recovery": "Valuable materials kept in circulation"
+      },
+      "sources": [
+        "https://www.unh.edu/sustainability/blog/2024/03/donate-unwanted-tech-unh-spring-e-waste-drive - 2024 E-waste drive details"
+      ]
+    }
+  ],
+  "aggregated_impact": {
+    "waste_diversion": "Nearly 200 tons diverted from landfills through Trash 2 Treasure alone",
+    "student_savings": "Over $500,000 saved by students through T2T program",
+    "zero_waste_venues": "Wildcat Stadium operates as 100% zero waste facility",
+    "recycling_infrastructure": "Over 10,000 receptacles and 175+ dumpsters with standardized labeling",
+    "composting_volume": "200,000+ pounds of food waste composted annually (documented in Food & Dining)",
+    "education_reach": "Hundreds of volunteers engaged in waste reduction programs"
+  },
+  "interconnections": {
+    "composting_link": "Food waste composting program detailed in Food & Dining category processes 200,000+ pounds annually",
+    "education_integration": "Bin goalies and waste ambassadors provide peer education at events and facilities",
+    "circular_economy": "T2T and reusable container programs exemplify circular economy principles",
+    "infrastructure_support": "Single-stream recycling and standardized signage create consistent campus-wide system"
+  }
+}
