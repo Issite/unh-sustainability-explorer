@@ -28,7 +28,21 @@ def index():
 @main.route('/programs')
 def programs():
     """Renders all programs (no search yet)."""
-    programs = data_manager.get_all_programs()
+
+    category = request.args.get('category', None)
+    keyword_string = request.args.get('search', None)
+
+    if keyword_string:
+        programs = data_manager.search_programs(keyword_string)
+    else:
+        programs = data_manager.get_all_programs()
+
+    if category:
+        # CUUUUURSED
+        programs = [p for p in programs if p.category == data_manager.get_all_categories()[category].get_name()]
+
+    if not programs:
+        return render_template('programs.html', programs=[], message="No programs found matching your criteria.")
 
     return render_template(
         'programs.html',
