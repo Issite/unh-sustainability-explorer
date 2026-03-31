@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+
+{% block title %}{{ program.program_name }} | UNH Sustainability Explorer{% endblock %}
+
+{% block content %}
+<section class="card detail-card">
+    <p>
+        <a class="back-link" href="{{ url_for('main.programs') }}">← Back to Programs</a>
+    </p>
+
+    <p class="eyebrow">{{ program.category }}</p>
+    <h1>{{ program.program_name }}</h1>
+
+    {% if program.subcategory %}
+    <p><strong>Subcategory:</strong> {{ program.subcategory }}</p>
+    {% endif %}
+
+    {% if program.status %}
+    <p><strong>Status:</strong> {{ program.status }}</p>
+    {% endif %}
+
+    {% if program.launch_date %}
+    <p><strong>Launch Date:</strong> {{ program.launch_date }}</p>
+    {% endif %}
+
+    {% if program.get_description() %}
+    <section class="detail-section">
+        <h2>Description</h2>
+        <p>{{ program.get_description() }}</p>
+    </section>
+    {% endif %}
+
+    {% if program.sources %}
+    <section class="detail-section">
+        <h2>Sources</h2>
+        <ul>
+            {% for source in program.sources %}
+            <li>{{ source }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    {% if program.related_programs %}
+    <section class="detail-section">
+        <h2>Related Programs</h2>
+        <ul>
+            {% for related in program.related_programs %}
+            <li>{{ related }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+</section>
+{% endblock %}

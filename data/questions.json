@@ -1,0 +1,1543 @@
+{
+  "questions": [
+    {
+      "question_id": "Q001",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "How many tons of food waste does UNH compost annually?",
+      "options": ["50 tons", "104 tons", "200 tons", "300 tons"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q002",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "What percentage of UNH's food purchases come from within 250 miles of campus?",
+      "options": ["10-15%", "20-25%", "30-35%", "40-45%"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q003",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "UNH composts food waste from all three dining halls",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q004",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "How many meals per week do UNH dining halls serve?",
+      "options": ["30,000", "50,000", "70,000", "90,000"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q005",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "What is UNH's waste rate per plate?",
+      "options": ["1.7 ounces", "3.2 ounces", "5.5 ounces", "7.1 ounces"],
+      "correct_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "Q006",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "UNH was the first university in the United States to sign the Slow Food agreement",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q007",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "Where is UNH's food waste transported for composting?",
+      "options": ["Durham Landfill", "Kingman Research Farm", "Portsmouth Facility", "Manchester Composting Center"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q008",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "The Local Harvest Feast sources 100% of ingredients from within 100 miles of campus",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q009",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "How many pounds of produce do UNH's own farms contribute annually to dining halls?",
+      "options": ["1,000 pounds", "3,000 pounds", "5,000 pounds", "10,000 pounds"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q010",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "UNH Dining Services serves 100% Fair Trade coffee",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q011",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "How many 4-star Green Restaurant certified facilities does UNH have?",
+      "options": ["1", "2", "3", "4"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q012",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "The composting program began in the mid-1990s",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q013",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "What percentage of UNH students experience some level of food insecurity according to surveys?",
+      "options": ["10%", "15%", "25%", "35%"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q014",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "When was Cats' Cupboard food pantry launched?",
+      "options": ["2018", "2020", "2022", "2024"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q015",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "Wildcat Stadium was designed to be a zero-waste facility when it opened in 2016",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q016",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "How many visits did Cats' Cupboard have in the 2022-2023 academic year?",
+      "options": ["543", "892", "1,453", "2,105"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q017",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "UNH uses food waste pulpers to grind food waste before composting",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q018",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "What temperature do the compost windrows reach during decomposition?",
+      "options": ["90°F", "110°F", "130°F", "150°F"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q019",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "Compost takes approximately one year to be ready for use on UNH fields",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q020",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "How many pounds of food waste are collected monthly during the academic year?",
+      "options": ["10,000-20,000", "25,000-40,000", "50,000-60,000", "70,000-80,000"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q021",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "Methane is 25 times more potent as a greenhouse gas than carbon dioxide",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q022",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "Who created the Swipe It Forward meal donation program?",
+      "options": ["UNH Administration", "Alana Davidson (student)", "Dining Services Director", "Faculty Committee"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q023",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "UNH's waste cooking oil is converted into biodiesel",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q024",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "Which dining halls are part of the composting program?",
+      "options": ["Only Holloway Commons", "Holloway and Philbrook only", "All three dining halls", "Only Memorial Union Building"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q025",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "The Food Repurposing Project partners with Gather, a Portsmouth-based nonprofit",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q026",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "When was the composting program significantly expanded with UNH Dining staff taking over collection?",
+      "options": ["1995", "2000", "2006", "2012"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q027",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "UNH is a member of the Menus of Change University Research Collaborative",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q028",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "What organization certifies UNH's 4-star Green Restaurants?",
+      "options": ["EPA", "Green Restaurant Association", "USDA", "LEED"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q029",
+      "type": "true_false",
+      "category": "Food & Dining",
+      "statement": "The Dairy Bar produces ice cream using milk from UNH's own dairy herd",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q030",
+      "type": "multiple_choice",
+      "category": "Food & Dining",
+      "question_text": "How many local farms does UNH partner with for food sourcing?",
+      "options": ["10", "25", "50", "100"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q031",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "What percentage of UNH's electricity comes from on-campus generation?",
+      "options": ["50%", "65%", "75%", "85%"],
+      "correct_index": 3,
+      "points": 10
+    },
+    {
+      "question_id": "Q032",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "How long is the pipeline that transports landfill gas to UNH?",
+      "options": ["5 miles", "8 miles", "12.7 miles", "15 miles"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q033",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "What percentage of UNH's heating and cooling needs does the EcoLine provide?",
+      "options": ["50%", "65%", "75%", "85%"],
+      "correct_index": 3,
+      "points": 10
+    },
+    {
+      "question_id": "Q034",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "When did the EcoLine project launch?",
+      "options": ["May 2007", "May 2009", "May 2011", "May 2015"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q035",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "The EcoLine project cost $49 million and was internally funded by UNH",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q036",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "How many extraction wells collect landfill gas at the Rochester landfill?",
+      "options": ["100 wells", "200 wells", "Over 300 wells", "Over 500 wells"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q037",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "UNH's cogeneration plant went online in 2006",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q038",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "What was UNH's greenhouse gas emissions reduction target for 2020?",
+      "options": ["25% reduction", "40% reduction", "50% reduction", "75% reduction"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q039",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "UNH achieved its 2020 emissions reduction goal three years early in 2017",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q040",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "What is UNH's emissions reduction target for 2030?",
+      "options": ["50% reduction", "65% reduction", "75% reduction", "100% reduction"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q041",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "When was the Energy Efficiency Fund launched?",
+      "options": ["2005", "2007", "2009", "2011"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q042",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "The Energy Efficiency Fund has generated over $1 million in energy savings returns",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q043",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "What is the heating capacity of the Northwest Biomass Heating Plant?",
+      "options": ["1.2 million BTU/hour", "2.45 million BTU/hour", "3.8 million BTU/hour", "5.0 million BTU/hour"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q044",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "UNH is the first higher education institution in the U.S. to use semi-dry woodchips for heating",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q045",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "When was the Northwest Biomass Heating Plant completed?",
+      "options": ["October 2016", "October 2017", "October 2018", "October 2019"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q046",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "How much area does the Northwest Biomass Heating Plant serve?",
+      "options": ["50,000 sq ft", "75,000 sq ft", "Over 100,000 sq ft", "150,000 sq ft"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q047",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "45 tons of woodchips equals the heat value of 4,300 gallons of fuel oil",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q048",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "When was the Energy Task Force created?",
+      "options": ["2003", "2005", "2007", "2009"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q049",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "SIMAP carbon accounting platform is used by over 500 universities and colleges worldwide",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q050",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "Starting in 2015, what percentage of UNH's electricity came from renewable sources?",
+      "options": ["20%", "40%", "60%", "100%"],
+      "correct_index": 0,
+      "points": 10
+    },
+    {
+      "question_id": "Q051",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "By 2016, UNH arranged for 80-100% of purchased electricity to come from renewable sources",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q052",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "What is UNH's carbon neutrality target year?",
+      "options": ["2050", "2075", "2100", "2150"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q053",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "The cogeneration plant can switch to natural gas when landfill gas supply is insufficient",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q054",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "How much did the cogeneration plant cost, including the chilled water plant?",
+      "options": ["$15 million", "$28 million", "$49 million", "$65 million"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q055",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "The cogeneration plant achieved a 21% reduction in greenhouse gas emissions in its first year",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q056",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "When was WildCAP first published?",
+      "options": ["2006", "2009", "2014", "2021"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q057",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "UNH's emissions reduction targets are more aggressive than the Paris Agreement",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q058",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "What was the actual emissions reduction achieved by FY2017?",
+      "options": ["35%", "42%", "51%", "60%"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q059",
+      "type": "true_false",
+      "category": "Energy & Climate",
+      "statement": "The Northwest Biomass Plant received APPA's 2020 Sustainability Innovation Award",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q060",
+      "type": "multiple_choice",
+      "category": "Energy & Climate",
+      "question_text": "How many square feet does the Durham campus have?",
+      "options": ["2 million", "4 million", "Over 6 million", "10 million"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q061",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "How many tons of waste has Trash 2 Treasure diverted from landfills since inception?",
+      "options": ["50 tons", "100 tons", "Nearly 200 tons", "300 tons"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q062",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "How much money has Trash 2 Treasure saved students in back-to-school expenses?",
+      "options": ["$100,000", "$250,000", "Over $500,000", "$1 million"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q063",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Trash 2 Treasure was started by students at UNH",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q064",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "When did UNH transition to single-stream recycling?",
+      "options": ["January 2010", "January 2013", "January 2015", "January 2018"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q065",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "How many indoor and outdoor receptacles does UNH have for recycling?",
+      "options": ["Over 1,000", "Over 5,000", "Over 10,000", "Over 15,000"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q066",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Plastic bags are a major contaminant that can invalidate entire dumpster loads of recycling",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q067",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "What is the seating capacity of the zero-waste Wildcat Stadium?",
+      "options": ["8,000", "11,015", "15,000", "20,000"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q068",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Wildcat Stadium opened in 2016 as UNH's first zero-waste facility",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q069",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "What are the volunteers called who help guests sort waste at stadium events?",
+      "options": ["Waste Warriors", "Bin Goalies", "Green Guards", "Eco Helpers"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q070",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Food waste at Wildcat Stadium is processed through Agricycle for renewable energy",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q071",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "Which plastics are accepted in UNH's single-stream recycling?",
+      "options": ["#1 and #2 only", "#1, #2, and #5", "All plastics #1-7", "#1, #2, #4, and #5"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q072",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "UNH partners with Waste Management for single-stream recycling",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q073",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "How many outdoor dumpsters does UNH have with standardized recycling graphics?",
+      "options": ["50+", "100+", "175+", "250+"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q074",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "The SEED program handles electronic waste disposal for UNH",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q075",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "Where are SEED electronic waste drop-offs located?",
+      "options": ["Main Street Office", "6 Leavitt Lane truck dock", "Memorial Union Building", "Dimond Library"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q076",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "SEED provides secure data destruction for all devices with storage",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q077",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "Which organization provides bins and disposal services for Trash 2 Treasure?",
+      "options": ["Waste Management", "Goodwill", "Salvation Army", "Habitat for Humanity"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q078",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Trash 2 Treasure collection runs from finals through the day after Commencement",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q079",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "What types of waste does UNH's Office of Environmental Health and Safety manage?",
+      "options": ["Only chemical waste", "Chemical and radioactive waste only", "Chemical, universal, radioactive, and biohazardous waste", "Only recyclables"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q080",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "University Day operates as a zero-waste event at UNH",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q081",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "When was the most recent documented e-waste collection drive at UNH?",
+      "options": ["April 2022", "April 2023", "April 2024", "April 2025"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q082",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Refreshed laptops from e-waste drives are provided to students through the Laptop Loaner program",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q083",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "What happens to resale proceeds from e-waste collection drives?",
+      "options": ["Goes to general university fund", "Benefits student support programs", "Funds new equipment purchases", "Donated to charity"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q084",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Every residence hall has a Trash 2 Treasure drop-off location",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q085",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "How often are T2T drop-off locations emptied during collection period?",
+      "options": ["Weekly", "Every other day", "At least once daily", "Twice daily"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q086",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "The Trash 2 Treasure fall sale is free and open to the public",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q087",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "What items does Trash 2 Treasure also recycle that cannot be resold?",
+      "options": ["Only furniture", "Old textiles and broken electronics", "Food waste", "Paper products"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q088",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "UNH requires online Hazardous Waste Management Training for waste generators",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q089",
+      "type": "multiple_choice",
+      "category": "Waste & Recycling",
+      "question_text": "Which certified partner handles secure data wiping for e-waste drives?",
+      "options": ["Waste Management", "Goodwill", "CoreTek", "Apple"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q090",
+      "type": "true_false",
+      "category": "Waste & Recycling",
+      "statement": "Zero-waste events at UNH have no trash bins, only compost and recycling",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q091",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How many passenger trips per year does Wildcat Transit provide?",
+      "options": ["500,000", "800,000", "1.2 million", "2 million"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q092",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How many bus routes does Wildcat Transit operate?",
+      "options": ["4 routes", "6 routes", "8 routes", "10 routes"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q093",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "The Campus Connector bus is free for all riders",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q094",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "What is the cash fare for public riders on off-campus Wildcat Transit routes?",
+      "options": ["$0.75", "$1.00", "$1.50", "$2.00"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q095",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "All Wildcat Transit buses are wheelchair accessible with bike racks",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q096",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "When was the Cat Trax bike share program launched?",
+      "options": ["Fall 2018", "Fall 2020", "Fall 2022", "Fall 2024"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q097",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How many bikes are in the Cat Trax bike share fleet?",
+      "options": ["15 bikes", "20 bikes", "30 bikes", "50 bikes"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q098",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "Cat Trax bike share is free for the first hour for UNH students",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q099",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How many rides did Cat Trax have in the 2023-2024 year?",
+      "options": ["1,500 rides", "2,500 rides", "3,942 rides", "5,000 rides"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q100",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "UNH attempted to create a bike share program for over 20 years before Cat Trax launched",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q101",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "What app is used for Cat Trax bike reservations?",
+      "options": ["Lime", "Bird", "Movatic", "Spin"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q102",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "Cat Trax operates year-round including winter months",
+      "is_true": false,
+      "points": 5
+    },
+    {
+      "question_id": "Q103",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How many members did Cat Trax have in 2024?",
+      "options": ["230 members", "380 members", "530 members", "750 members"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q104",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "UNH has Nissan Leaf electric vehicles in its fleet",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q105",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "When was the Level 2 EV charging station installed with Town of Durham?",
+      "options": ["2012", "2015", "2018", "2020"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q106",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "The EcoCat labeling program was launched in 2009",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q107",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "What is the annual ZipCar membership fee for UNH members?",
+      "options": ["$15", "$25", "$35", "$50"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q108",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How many ZipCar vehicles are available on campus?",
+      "options": ["One", "Two", "Three", "Four"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q109",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "ZipCar hourly rates start at $7.50 and include gas and insurance",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q110",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How much has UNH received in federal and state transportation grants?",
+      "options": ["Over $5 million", "Over $10 million", "Over $23 million", "Over $50 million"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q111",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "All new transit purchases since 2008 are CARB certified B20 diesel or CNG",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q112",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "Where are the ZipCar vehicles parked on campus?",
+      "options": ["Main Street Lot", "Maxcy Parking Lot", "A-Lot", "West Edge Parking"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q113",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "The Transportation Policy Committee received its largest single grant in 25 years in 2022",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q114",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "What percentage of STARS transportation points does UNH achieve?",
+      "options": ["50%", "56%", "66%", "75%"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q115",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "Wildcat Transit serves 8 communities in the Seacoast region",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q116",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "Which bike shop provides maintenance for Cat Trax bikes?",
+      "options": ["Durham Bike Shop", "Oyster River Cycle and Sport", "Seacoast Bikes", "Campus Cycles"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q117",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "UNH has flexible work arrangement policies to reduce commuting emissions",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q118",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "How many miles were ridden on Cat Trax bikes in 2023-2024?",
+      "options": ["1,500 miles", "2,500 miles", "3,925 miles", "5,000 miles"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q119",
+      "type": "true_false",
+      "category": "Transportation",
+      "statement": "Seniors over 65 receive half-fare on Wildcat Transit",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q120",
+      "type": "multiple_choice",
+      "category": "Transportation",
+      "question_text": "What fuel types does the Wildcat Transit fleet use?",
+      "options": ["Diesel only", "CNG only", "CNG, B20 biodiesel, and electric", "Gasoline and diesel"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q121",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "How many credits are required for the Sustainability Dual Major?",
+      "options": ["24 credits", "28 credits", "32 credits", "36 credits"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q122",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "UNH is one of the only universities in the country to offer a dual major in sustainability",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q123",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "What GPA is required to enroll in the Sustainability Dual Major?",
+      "options": ["2.0 or above", "2.5 or above", "3.0 or above", "3.5 or above"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q124",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "Students from CT, MA, ME, and RI may qualify for a tuition discount of about $9,000/year for the Sustainability Dual Major",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q125",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "How many credits are required for the Environmental Conservation and Sustainability Minor?",
+      "options": ["12 credits", "16 credits", "20 credits", "24 credits"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q126",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "UNH was the first university in the US to offer the EcoGastronomy dual major",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q127",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "Where do EcoGastronomy students complete their mandatory study abroad semester?",
+      "options": ["Paris, France", "Barcelona, Spain", "Ascoli Piceno, Italy", "London, England"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q128",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "The UNH Sustainability Institute is the oldest endowed sustainability program in the US",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q129",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "Who is the Chief Sustainability Officer at UNH?",
+      "options": ["Dr. John Smith", "Dr. Fiona Wilson", "Dr. Sarah Jones", "Dr. Michael Brown"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q130",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "UNH offers nearly 40 sustainability-related majors and minors",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q131",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "When was the Changemaker Collaborative (formerly Center for Social Innovation) founded?",
+      "options": ["2010", "2015", "2018", "2020"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q132",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "How many credits do Semester in City and Semester for Impact programs provide?",
+      "options": ["8 credits", "12 credits", "16 credits", "20 credits"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q133",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "Semester for Impact participants receive approximately $2,000 as an AmeriCorps award",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q134",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "How many students and alumni does the Changemaker Collaborative serve annually?",
+      "options": ["Over 500", "Over 1,000", "Over 2,000", "Over 5,000"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q135",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "The Sustainability Institute joined the Changemaker Collaborative partnership in 2019",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q136",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "When was the New England Municipal Sustainability Network established?",
+      "options": ["2005", "2010", "2015", "2020"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q137",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "Climate Solutions New England provides an interactive New England climate data map",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q138",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "How many active member communities are in the New England Municipal Sustainability Network?",
+      "options": ["10+", "20+", "30+", "50+"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q139",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "Food Solutions New England is coordinated by the UNH Sustainability Institute",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q140",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "Which country can Environmental Conservation students study abroad through the EcoQuest program?",
+      "options": ["Australia", "New Zealand", "Costa Rica", "Iceland"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q141",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "The Sustainable Energy Minor focuses on renewable technologies and green building",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q142",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "What education award discount do Semester in City graduates receive for Carsey master's programs?",
+      "options": ["$2,000", "$3,500", "$5,000", "$7,500"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q143",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "Up to 3 study abroad courses can count toward the Sustainability Dual Major electives",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q144",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "Which professorship focuses on sustainable agriculture and food systems at UNH?",
+      "options": ["Wilson Professorship", "Thomas W. Haas Professorship", "Durham Chair", "Seacoast Fellowship"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q145",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "The B-Impact Clinic helps students complete carbon footprint analyses for organizations",
+      "is_true": false,
+      "points": 5
+    },
+    {
+      "question_id": "Q146",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "Which three schools partner on the EcoGastronomy dual major?",
+      "options": ["Engineering, Business, Liberal Arts", "COLSA, Paul College, Sustainability Institute", "Sciences, Humanities, Education", "Law, Medicine, Business"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q147",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "The Climate Action Clinic helps teams complete carbon footprint analyses for organizations",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q148",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "What minimum grade is required for courses in the Environmental Conservation Minor?",
+      "options": ["D or better", "C- or better", "C or better", "B- or better"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q149",
+      "type": "true_false",
+      "category": "Academics & Research",
+      "statement": "The Social Venture Innovation Challenge provides seed funding for sustainable business ideas",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q150",
+      "type": "multiple_choice",
+      "category": "Academics & Research",
+      "question_text": "How many credits of core courses are required for the Sustainability Dual Major?",
+      "options": ["8 credits", "12 credits", "16 credits", "20 credits"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q151",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "What LEED certification level did the Peter T. Paul College of Business achieve?",
+      "options": ["LEED Certified", "LEED Silver", "LEED Gold", "LEED Platinum"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q152",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "UNH requires LEED Silver equivalent for all new construction and major renovations",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q153",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "When did Peter T. Paul College receive LEED Gold certification?",
+      "options": ["2010", "2013", "2016", "2019"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q154",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "UNH was one of the first US campuses to receive EPA ENERGY STAR rating for residence halls",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q155",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "What is UNH's AASHE STARS sustainability rating?",
+      "options": ["Bronze", "Silver", "Gold", "Platinum"],
+      "correct_index": 3,
+      "points": 10
+    },
+    {
+      "question_id": "Q156",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "UNH has maintained STARS Platinum rating since 2017",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q157",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "How many universities nationally have achieved STARS Platinum rating?",
+      "options": ["Fewer than 5", "Fewer than 10", "Fewer than 20", "Fewer than 50"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q158",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "UNH emits 2/3 less carbon pollution than the average reporting campus",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q159",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "When did UNH achieve Fair Trade Campus certification?",
+      "options": ["2018", "2019", "2021", "2023"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q160",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "The Net Impact student organization led UNH's Fair Trade certification campaign",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q161",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "How many Fair Trade products must be offered at every dining outlet for certification?",
+      "options": ["One", "Two", "Three", "Four"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q162",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "Sustainability Advocates are elected positions on residence hall councils",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q163",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "How many residence halls participate in the Sustainability Advocates program?",
+      "options": ["5 halls", "8 halls", "11 halls", "15 halls"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q164",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "Sustainability Advocates meet weekly with a Sustainability Advocates Intern",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q165",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "How much has UNH reduced annual water use per person since 2006?",
+      "options": ["250 gallons", "450 gallons", "679 gallons", "900 gallons"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q166",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "The 21-Day Racial Equity Challenge was brought to UNH in 2018",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q167",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "How many UNH participants joined the 21-Day Racial Equity Challenge in 2019?",
+      "options": ["Over 200", "Over 350", "Over 500", "Over 750"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q168",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "The 21-Day Challenge requires 10-15 minutes daily for 3 weeks",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q169",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "What percentage of STARS buildings points does UNH achieve compared to average?",
+      "options": ["28% vs 20%", "35% vs 28%", "40% vs 28%", "50% vs 35%"],
+      "correct_index": 2,
+      "points": 10
+    },
+    {
+      "question_id": "Q170",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "The Sustainability Task Force has operated for over a decade",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q171",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "When is Earth Day week celebrated at UNH?",
+      "options": ["March 21-27", "April 21-27", "May 21-27", "June 21-27"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q172",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "UNH offers a LEED Green Associate certification through partnership with Everblue Training",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q173",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "What certification does UNH's carbon footprinting professional development provide?",
+      "options": ["EPA Certification", "Basic GHG accounting certificate", "ISO 14001", "Carbon Trust Standard"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q174",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "UNH employees receive a paid day for community service",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q175",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "When did DeMeritt Hall receive LEED Silver certification?",
+      "options": ["2006", "2008", "2010", "2012"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q176",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "James Hall renovation achieved LEED Gold certification in 2010",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q177",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "What percentage of total STARS points does UNH self-generate for energy?",
+      "options": ["75%", "85%", "95%", "100%"],
+      "correct_index": 3,
+      "points": 10
+    },
+    {
+      "question_id": "Q178",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "UNH uses Safe Zones Training as part of diversity and equity professional development",
+      "is_true": true,
+      "points": 5
+    },
+    {
+      "question_id": "Q179",
+      "type": "multiple_choice",
+      "category": "Campus & Community",
+      "question_text": "How many outreach events about Fair Trade were required for campus certification?",
+      "options": ["Two", "Four", "Six", "Eight"],
+      "correct_index": 1,
+      "points": 10
+    },
+    {
+      "question_id": "Q180",
+      "type": "true_false",
+      "category": "Campus & Community",
+      "statement": "The Sustainability Task Force includes faculty, staff, and students",
+      "is_true": true,
+      "points": 5
+    }
+  ]
+}
