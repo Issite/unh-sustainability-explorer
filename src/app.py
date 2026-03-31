@@ -30,7 +30,7 @@ def programs():
     """Renders all programs (no search yet)."""
 
     category = request.args.get('category', None)
-    keyword_string = request.args.get('search', None)
+    keyword_string = request.args.get('keyword', None)
 
     if keyword_string:
         programs = data_manager.search_programs(keyword_string)
@@ -46,6 +46,7 @@ def programs():
 
     return render_template(
         'programs.html',
+        categories=data_manager.get_all_categories(),
         programs=programs
     )
 
