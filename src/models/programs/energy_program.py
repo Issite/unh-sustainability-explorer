@@ -1,6 +1,6 @@
 """EnergyProgram class for Energy & Climate sustainability programs."""
 
-from models.sustainability_program import SustainabilityProgram
+from src.models.sustainability_program import SustainabilityProgram
 
 # Attribute configurations for energy programs
 ENERGY_DICT_ATTRS = [

@@ -2,13 +2,13 @@
 import json
 from pathlib import Path
 
-from models.category import Category
-from models.programs.food_program import FoodProgram
-from models.programs.energy_program import EnergyProgram
-from models.programs.waste_program import WasteProgram
-from models.programs.transportation_program import TransportationProgram
-from models.programs.academic_program import AcademicProgram
-from models.programs.campus_program import CampusProgram
+from src.models.category import Category
+from src.models.programs.food_program import FoodProgram
+from src.models.programs.energy_program import EnergyProgram
+from src.models.programs.waste_program import WasteProgram
+from src.models.programs.transportation_program import TransportationProgram
+from src.models.programs.academic_program import AcademicProgram
+from src.models.programs.campus_program import CampusProgram
 
 DATA_PATH = Path(__file__).resolve().parents[2] / "data"
 

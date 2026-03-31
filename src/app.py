@@ -10,7 +10,7 @@ from flask import (
     url_for,
 )
 
-from models.data_manager import DataManager
+from src.models.data_manager import DataManager
 main = Blueprint("main", __name__)
 
 
@@ -73,6 +73,10 @@ def create_app():
     return app
 
 
+# app.py should not be called from the command line,
+# Use `python3 main.py` from project root instead.
+"""
 if __name__ == "__main__":
     app = create_app()
     app.run(debug=True)
+"""
