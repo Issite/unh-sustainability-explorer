@@ -16,9 +16,10 @@ DATA_PATH = Path(__file__).resolve().parents[2] / "data"
 class DataManager:
     """Handles loading and accessing sustainability data."""
 
-    def __init__(self):
+    def __init__(self, db):
         """Initialize the data manager."""
         self.categories = {}
+        self.db = db
 
     def load_data(self):
         """

@@ -1,5 +1,3 @@
-from flask import abort
-
 from flask import (
     Blueprint,
     Flask,
@@ -8,20 +6,19 @@ from flask import (
     render_template,
     request,
     url_for,
+    abort,
+    current_app
 )
-
+from flask_sqlalchemy import SQLAlchemy
 from src.models.data_manager import DataManager
+
 main = Blueprint("main", __name__)
-
-
-data_manager = DataManager()
-data_manager.load_data()
 
 
 @main.route('/')
 def index():
     """Renders the homepage with a list of categories."""
-    categories = data_manager.get_all_categories()
+    categories = current_app.data_manager.get_all_categories()
     return render_template('index.html', categories=categories)
 
 
@@ -33,20 +30,20 @@ def programs():
     keyword_string = request.args.get('keyword', None)
 
     if keyword_string:
-        programs = data_manager.search_programs(keyword_string)
+        programs = current_app.data_manager.search_programs(keyword_string)
     else:
-        programs = data_manager.get_all_programs()
+        programs = current_app.data_manager.get_all_programs()
 
     if category:
         # CUUUUURSED
-        programs = [p for p in programs if p.category == data_manager.get_all_categories()[category].get_name()]
+        programs = [p for p in programs if p.category == current_app.data_manager.get_all_categories()[category].get_name()]
 
     if not programs:
         return render_template('programs.html', programs=[], message="No programs found matching your criteria.")
 
     return render_template(
         'programs.html',
-        categories=data_manager.get_all_categories(),
+        categories=current_app.data_manager.get_all_categories(),
         programs=programs
     )
 
@@ -54,7 +51,7 @@ def programs():
 @main.route('/programs/<program_id>')
 def program_detail(program_id):
     """Render the detail page for one program."""
-    program = data_manager.get_program_by_id(program_id)
+    program = current_app.data_manager.get_program_by_id(program_id)
 
     if not program:
         abort(404)
@@ -84,14 +81,9 @@ def create_app():
         template_folder="../templates",
         static_folder="../static",
     )
+    app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///use.db"
+    db = SQLAlchemy(app)
+    app.data_manager = DataManager(db)
+    app.data_manager.load_data() # NOTE: Remove when data is already in database!
     app.register_blueprint(main)
     return app
-
-
-# app.py should not be called from the command line,
-# Use `python3 main.py` from project root instead.
-"""
-if __name__ == "__main__":
-    app = create_app()
-    app.run(debug=True)
-"""
