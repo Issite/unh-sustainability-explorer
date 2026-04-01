@@ -1,6 +1,6 @@
 """Transportation program model for UNH sustainability programs."""
 
-from models.sustainability_program import SustainabilityProgram
+from src.models.sustainability_program import SustainabilityProgram
 
 
 class TransportationProgram(SustainabilityProgram):

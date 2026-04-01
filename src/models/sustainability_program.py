@@ -16,6 +16,11 @@ class SustainabilityProgram:
         self.related_programs = program_data.get('related_programs', [])
         self.sources = program_data.get('sources', [])
     
+    def get_category(self):
+        """Return program category."""
+        print(f"Getting category for program {self.program_id}: {self.category}")
+        return self.category
+
     def get_description(self):
         """Return program description."""
         return self.description

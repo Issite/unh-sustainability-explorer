@@ -163,17 +163,38 @@ p {
   font-weight: 600;
 }
 
+.filters {
+  margin-top: 1rem;
+}
+
 .search-form {
-  display: grid;
-  gap: 0.45rem;
-  max-width: 680px;
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 600px;
+}
+
+.search-form input[type="text"] {
+  flex: 1 1 100%;
+  min-width: 220px;
+}
+
+.search-form select {
+  flex: 1;
+  min-width: 180px;
+}
+
+.search-form button {
+  flex-shrink: 0;
 }
 
 label {
   font-weight: 600;
 }
 
-input[type="text"] {
+input[type="text"],
+select {
   border: 1px solid var(--border);
   border-radius: 10px;
   padding: 0.65rem 0.7rem;
@@ -187,6 +208,7 @@ button {
   padding: 0.6rem 0.85rem;
   background: var(--brand);
   color: #fff;
+  font: inherit;
   font-weight: 600;
   cursor: pointer;
 }
