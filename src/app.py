@@ -10,7 +10,7 @@ from flask import (
     current_app
 )
 from flask_sqlalchemy import SQLAlchemy
-from src.models.data_manager import DataManager
+from src.data_manager import DataManager
 
 main = Blueprint("main", __name__)
 

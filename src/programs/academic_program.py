@@ -1,6 +1,6 @@
 """Academic program model for UNH sustainability programs."""
 
-from src.models.sustainability_program import SustainabilityProgram
+from src.sustainability_program import SustainabilityProgram
 
 # Attribute configurations
 ACADEMIC_DICT_ATTRS = [
