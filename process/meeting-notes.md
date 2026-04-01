@@ -27,3 +27,8 @@
 * Connect to a database (replace JSON later)
 * Polish UI and styling for better user experience
 
+## 4/1/26 - Isaac
+* Met in class
+* Gave stand up report on sprint two progress.
+* Planned sprint three: I'll be implementing the database and refactoring the JSON data into it.
+* Agreed to meet Thursday, 4/2/26 to work on URC poster.
