@@ -29,11 +29,11 @@
 ## Installation
 
 1. Clone this repository, and navigate to it in your terminal.
-2. Set up your python virtual environment with `python -m venv venv`.
-3. Activate the virtual environment with `source venv/Scripts/activate` (if on Windows), or `source venve/bin/activate` (if on Linux/UNIX/MacOS).
+2. Create your python virtual environment with `python -m venv venv`.
+3. Activate the virtual environment with `source venv/Scripts/activate` (if on Windows), or `source venv/bin/activate` (if on Linux/UNIX/MacOS).
 4. Install dependencies with `pip install -r requirements.txt`.
 5. (Optional) Install development requirements with `pip install -r dev-requirements.txt`.
-6. Run the application with `python3 main.py`.
+6. Run the application with `python main.py` (Windows) or `python3 main.py` (Linux/UNIX/MacOS).
 7. Follow the link in your terminal, or open your web browser to `localhost:5000`.
 
 ## API
