@@ -1,0 +1,38 @@
+from src.app import db
+
+class SustainabilityProgram(db.Model):
+    """Base class for sustainability programs."""
+
+    __tablename__ = 'sustainability_programs'
+
+    id = db.Column(db.String, primary_key=True)
+    name = db.Column(db.String, nullable=False)
+    category = db.Column(db.String, nullable=False)
+    description = db.Column(db.Text, nullable=True)
+
+    # Optional fields
+    subcategory = db.Column(db.String, nullable=True)
+    status = db.Column(db.String, nullable=True)
+    launch_date = db.Column(db.String, nullable=True)
+    related_programs = db.Column(db.PickleType, nullable=True)  # Store list of related program IDs
+    sources = db.Column(db.PickleType, nullable=True)  # Store list of source URLs
+
+    # Additional fields
+    additional_info = db.Column(db.PickleType, nullable=True)  # Store dict of additional info
+
+    def __init__(self, program_data):
+        """Initialize a sustainability program from JSON data."""
+        self.id = program_data.get('program_id')
+        self.name = program_data.get('program_name')
+        self.category = program_data.get('category')
+        self.description = program_data.get('full_description', '')
+        
+        self.subcategory = program_data.get('subcategory', '')
+        self.status = program_data.get('status', 'Unknown')
+        self.launch_date = program_data.get('launch_date', '')
+        self.related_programs = program_data.get('related_programs', [])
+        self.sources = program_data.get('sources', [])
+
+        self.additional_info = {k: v for k, v in program_data.items() if k not in {'program_id', 'program_name', 'category', 'full_description', 'subcategory', 'status', 'launch_date', 'related_programs', 'sources'}}
+
+    

@@ -1,6 +1,7 @@
 """Data manager  to load and manage sustainability data from JSON files."""
 import json
 from pathlib import Path
+from flask_sqlalchemy import inspect
 
 from src.category import Category
 from src.programs.food_program import FoodProgram
@@ -11,7 +12,6 @@ from src.programs.academic_program import AcademicProgram
 from src.programs.campus_program import CampusProgram
 
 DATA_PATH = Path(__file__).resolve().parents[2] / "data"
-
 
 class DataManager:
     """Handles loading and accessing sustainability data."""
@@ -27,6 +27,12 @@ class DataManager:
 
         :return: None
         """
+
+        inspector = inspect(self.db)
+        if inspector.get_table_names():
+            print("Database already has tables. Skipping data loading.")
+            return
+        
         files = {
             "dining": ("food-dinning.json", FoodProgram),
             "power": ("energy-climate.json", EnergyProgram),
