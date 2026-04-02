@@ -13,6 +13,7 @@ from src.programs.campus_program import CampusProgram
 
 DATA_PATH = Path(__file__).resolve().parents[2] / "data"
 
+
 class DataManager:
     """Handles loading and accessing sustainability data."""
 
@@ -24,6 +25,9 @@ class DataManager:
     def load_data(self):
         """
         Load all JSON data into Category and Program objects.
+
+        This should hopefully be obsolete at some point when database is done.
+        I'll leave it in for posterity, might be useful for updating data.
 
         :return: None
         """
@@ -63,6 +67,7 @@ class DataManager:
             category = Category(name, description)
 
             for program_dict in data.get("programs", []):
+                # TODO: Replace this with database loading system.
                 program = program_class(program_dict)
                 category.add_program(program)
 
