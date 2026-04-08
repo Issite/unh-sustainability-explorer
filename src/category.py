@@ -19,7 +19,7 @@ class Category:
         """
         self.name = name
         self.description = description
-        self.programs = []
+        self.programs = 0
 
     def get_name(self):
         """Return the category name."""
@@ -36,23 +36,20 @@ class Category:
         Returns:
             int: Number of programs
         """
-        return len(self.programs)
+        return self.programs
 
-    def add_program(self, program):
+    def add_program(self):
         """
         Add a program to this category.
-
-        Args:
-            program (SustainabilityProgram): Program to add
         """
-        self.programs.append(program)
+        self.programs += 1
 
     def get_all_programs(self):
         """
         Return all programs in this category.
 
         Returns:
-            list: List of all SustainabilityProgram objects
+            int: Count of all SustainabilityProgram objects
         """
         return self.programs
 
@@ -66,9 +63,7 @@ class Category:
         Returns:
             SustainabilityProgram: The program object, or None if not found
         """
-        for program in self.programs:
-            if program.program_id == program_id:
-                return program
+        # This method is not applicable since we're using a database
         return None
 
     def get_programs_by_subcategory(self, subcategory):
@@ -81,7 +76,9 @@ class Category:
         Returns:
             list: Programs matching the subcategory
         """
-        return [p for p in self.programs if p.subcategory == subcategory]
+        # This method is not applicable since we're using a database
+        # return [p for p in self.programs if p.subcategory == subcategory]
+        return None
 
     def get_aggregated_metrics(self):
         """
@@ -91,11 +88,11 @@ class Category:
             dict: Aggregated metrics (placeholder for now)
         """
         # TODO: Implement actual aggregation logic
+        # Nope actually, DB
         return {
-            'total_programs': len(self.programs),
-            'categories_represented': len(set(p.subcategory for p in self.programs))
+            'total_programs': self.programs
         }
 
     def __str__(self):
         """Return string representation for printing."""
-        return f"{self.name} ({len(self.programs)} programs)"
+        return f"{self.name} ({self.programs} programs)"

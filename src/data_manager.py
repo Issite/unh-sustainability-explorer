@@ -72,9 +72,6 @@ class DataManager:
                 existing_program = db.session.query(SustainabilityProgram).filter_by(id=program.id).first()
                 if existing_program:
                     continue  # Skip if the program already exists
-                # TODO: Replace this with database loading system.
-                """program = program_class(program_dict)
-                category.add_program(program)"""
                 db.session.add(program)
                 print(f"Added program {program.id} to database.")
             
