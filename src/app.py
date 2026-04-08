@@ -29,7 +29,7 @@ def programs():
     category = request.args.get('category', None)
     keyword_string = request.args.get('keyword', None)
 
-    programs = current_app.data_manager.search_programs(category, keyword_string)
+    programs = current_app.data_manager.search_programs(categorys, keyword_string)
     
     if not programs:
         return render_template('programs.html', programs=[], message="No programs found matching your criteria.")

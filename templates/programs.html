@@ -13,7 +13,7 @@
             <select name="category">
                 <option value="">All Categories</option>
                 {% for category in categories %}
-                    <option value="{{ category }}" {% if request.args.get('category') == category %}selected{% endif %}>{{ categories[category].name }}</option>
+                    <option value="{{ category.get_id() }}" {% if request.args.get('category') == category.get_id() %}selected{% endif %}>{{ category.get_name() }}</option>
                 {% endfor %}
             </select>
             

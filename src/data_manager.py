@@ -16,10 +16,6 @@ DATA_PATH = Path(__file__).resolve().parents[1] / "data"
 class DataManager:
     """Handles loading and accessing sustainability data."""
 
-    def __init__(self):
-        """Initialize the data manager."""
-        self.categories = {}
-
     def load_data(self):
         """
         Load all JSON data into Category and Program objects.
@@ -44,7 +40,7 @@ class DataManager:
             print("Database already has tables. Skipping data loading.")
             # return
 
-        for idx, category_id, filename in enumerate(files.items()):
+        for category_id, filename in files.items():
             file_path = DATA_PATH / filename
 
             with open(file_path, "r", encoding="utf-8") as file:
@@ -62,7 +58,7 @@ class DataManager:
                 name = category_id
                 description = ""
 
-            category = Category(id=str(idx), name=name, description=description)
+            category = Category(id=category_id, name=name, description=description)
 
             for program_dict in data.get("programs", []):
                 program = SustainabilityProgram(program_dict)
@@ -71,11 +67,15 @@ class DataManager:
                 if existing_program:
                     continue  # Skip if the program already exists
                 db.session.add(program)
+                category.add_program()
                 print(f"Added program {program.id} to database.")
             
-            db.session.commit()
+            existing_category = db.session.query(Category).filter_by(id=category.id).first()
+            if existing_category:
+                continue  # Skip if the category already exists
+            db.session.add(category)
 
-            self.categories[category_id] = category
+        db.session.commit()
 
     def get_all_categories(self):
         """
@@ -84,7 +84,7 @@ class DataManager:
         :return: Dictionary of category_id to Category objects
         :rtype: dict
         """
-        return self.categories
+        return db.session.query(Category).all()
 
     def get_all_programs(self):
         """
@@ -110,12 +110,12 @@ class DataManager:
             return program
         return None
 
-    def search_programs(self, category, keyword):
+    def search_programs(self, category_id, keyword):
         """
         Search for programs by name or description.
 
-        :param category: The category to filter by (optional)
-        :type category: str or None
+        :param category_id: The category to filter by (optional)
+        :type category_id: str or None
         :param keyword: The search query string (optional)
         :type keyword: str or None
         :return: A list of matching Program objects
@@ -123,10 +123,11 @@ class DataManager:
         """
         keyword = keyword.lower() if keyword else ""
 
-        if category and category in self.categories:
-            category_name = self.categories[category].get_name()
+        if category_id:
+            if not (category := db.session.query(Category).filter_by(id=category_id).first()):
+                return []
             results = db.session.query(SustainabilityProgram).filter(
-                (SustainabilityProgram.category == category_name) & (
+                (SustainabilityProgram.category == category.get_name()) & (
                     SustainabilityProgram.name.ilike(f"%{keyword}%") | SustainabilityProgram.description.ilike(f"%{keyword}%")
                 )
             ).all()
@@ -146,10 +147,10 @@ class DataManager:
         """
         stats = []
 
-        for category_id, category in self.categories.items():
+        for category in db.session.query(Category).all():
             stats.append(
                 {
-                    "category_id": category_id,
+                    "category_id": category.id,
                     "name": category.get_name(),
                     "program_count": category.get_program_count(),
                     "metrics": category.get_aggregated_metrics(),

@@ -20,12 +20,12 @@
     <h2>Program Categories</h2>
     <p>Start with a category to see related initiatives.</p>
     <div class="category-grid">
-        {% for category_id in categories.keys() %}
+        {% for category in categories %}
         <article class="category-card">
-            <h3>{{ categories[category_id].get_name() }}</h3>
-            <p>{{ categories[category_id].get_description() }}</p>
-            <p><strong>{{ categories[category_id].get_program_count() }}</strong> programs</p>
-            <a href="{{ url_for('main.programs', category=category_id) }}">View programs</a>
+            <h3>{{ category.get_name() }}</h3>
+            <p>{{ category.get_description() }}</p>
+            <p><strong>{{ category.get_program_count() }}</strong> programs</p>
+            <a href="{{ url_for('main.programs', category=category.id) }}">View programs</a>
         </article>
         {% endfor %}
     </div>

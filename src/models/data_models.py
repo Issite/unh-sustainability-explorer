@@ -71,12 +71,17 @@ class Category(db.Model):
     id = db.Column(db.String, primary_key=True)
     name = db.Column(db.String, nullable=False)
     description = db.Column(db.Text, nullable=True)
+    programs = db.Column(db.Integer, default=0)
 
     def __init__(self, id, name, description):
         self.id = id
         self.name = name
         self.description = description
         self.programs = 0
+
+    def get_id(self):
+        """Return category ID."""
+        return self.id
 
     def get_name(self):
         """Return category name."""
