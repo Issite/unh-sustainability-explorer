@@ -61,3 +61,35 @@ class SustainabilityProgram(db.Model):
             Status: {self.status}
             Description: {self.description[:200]}...
             """
+
+
+class Category(db.Model):
+    """Class representing a sustainability category."""
+
+    __tablename__ = 'categories'
+
+    id = db.Column(db.String, primary_key=True)
+    name = db.Column(db.String, nullable=False)
+    description = db.Column(db.Text, nullable=True)
+
+    def __init__(self, id, name, description):
+        self.id = id
+        self.name = name
+        self.description = description
+        self.programs = 0
+
+    def get_name(self):
+        """Return category name."""
+        return self.name
+    
+    def get_description(self):
+        """Return category description."""
+        return self.description
+    
+    def get_program_count(self):
+        """Return number of programs in this category."""
+        return self.programs
+    
+    def add_program(self):
+        """Increment program count for this category."""
+        self.programs += 1

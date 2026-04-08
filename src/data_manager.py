@@ -2,9 +2,7 @@
 import json
 from pathlib import Path
 from sqlalchemy import inspect
-from src.models.data_models import db, SustainabilityProgram
-
-from src.category import Category
+from src.models.data_models import db, SustainabilityProgram, Category
 from src.programs.food_program import FoodProgram
 from src.programs.energy_program import EnergyProgram
 from src.programs.waste_program import WasteProgram
@@ -32,21 +30,21 @@ class DataManager:
         :return: None
         """
         
+        files = {
+            "dining": "food-dinning.json",
+            "power": "energy-climate.json",
+            "recycling": "waste-recycling.json",
+            "transit": "transportation.json",
+            "library": "academics-research.json",
+            "community": "campus-community.json",
+        }
+
         inspector = inspect(db.engine)
         if inspector.get_table_names():
             print("Database already has tables. Skipping data loading.")
             # return
-        
-        files = {
-            "dining": ("food-dinning.json", FoodProgram),
-            "power": ("energy-climate.json", EnergyProgram),
-            "recycling": ("waste-recycling.json", WasteProgram),
-            "transit": ("transportation.json", TransportationProgram),
-            "library": ("academics-research.json", AcademicProgram),
-            "community": ("campus-community.json", CampusProgram),
-        }
 
-        for category_id, (filename, program_class) in files.items():
+        for idx, category_id, filename in enumerate(files.items()):
             file_path = DATA_PATH / filename
 
             with open(file_path, "r", encoding="utf-8") as file:
@@ -64,7 +62,7 @@ class DataManager:
                 name = category_id
                 description = ""
 
-            category = Category(name, description)
+            category = Category(id=str(idx), name=name, description=description)
 
             for program_dict in data.get("programs", []):
                 program = SustainabilityProgram(program_dict)
