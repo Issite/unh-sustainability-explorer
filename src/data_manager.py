@@ -1,7 +1,8 @@
 """Data manager  to load and manage sustainability data from JSON files."""
 import json
 from pathlib import Path
-from flask_sqlalchemy import inspect
+from sqlalchemy import inspect
+from src.models.data_models import db, SustainabilityProgram
 
 from src.category import Category
 from src.programs.food_program import FoodProgram
@@ -11,16 +12,15 @@ from src.programs.transportation_program import TransportationProgram
 from src.programs.academic_program import AcademicProgram
 from src.programs.campus_program import CampusProgram
 
-DATA_PATH = Path(__file__).resolve().parents[2] / "data"
+DATA_PATH = Path(__file__).resolve().parents[1] / "data"
 
 
 class DataManager:
     """Handles loading and accessing sustainability data."""
 
-    def __init__(self, db):
+    def __init__(self):
         """Initialize the data manager."""
         self.categories = {}
-        self.db = db
 
     def load_data(self):
         """
@@ -31,8 +31,8 @@ class DataManager:
 
         :return: None
         """
-
-        inspector = inspect(self.db)
+        
+        inspector = inspect(db.engine)
         if inspector.get_table_names():
             print("Database already has tables. Skipping data loading.")
             return
@@ -67,9 +67,17 @@ class DataManager:
             category = Category(name, description)
 
             for program_dict in data.get("programs", []):
+                program = SustainabilityProgram(program_dict)
+                # Check if the program already exists in the database
+                existing_program = db.session.query(SustainabilityProgram).filter_by(id=program.id).first()
+                if existing_program:
+                    continue  # Skip if the program already exists
                 # TODO: Replace this with database loading system.
-                program = program_class(program_dict)
-                category.add_program(program)
+                """program = program_class(program_dict)
+                category.add_program(program)"""
+                db.session.add(program)
+            
+            db.session.commit()
 
             self.categories[category_id] = category
 

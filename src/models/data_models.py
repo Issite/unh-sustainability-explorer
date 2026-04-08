@@ -1,4 +1,6 @@
-from src.app import db
+from flask_sqlalchemy import SQLAlchemy
+
+db = SQLAlchemy()
 
 class SustainabilityProgram(db.Model):
     """Base class for sustainability programs."""

@@ -1,6 +1,6 @@
 """Waste and recycling program model for UNH sustainability programs."""
 
-from src.sustainability_program import SustainabilityProgram
+from src.programs.sustainability_program import SustainabilityProgram
 
 
 class WasteProgram(SustainabilityProgram):

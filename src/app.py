@@ -9,8 +9,8 @@ from flask import (
     abort,
     current_app
 )
-from flask_sqlalchemy import SQLAlchemy
 from src.data_manager import DataManager
+from src.models.data_models import db
 
 main = Blueprint("main", __name__)
 
@@ -82,8 +82,13 @@ def create_app():
         static_folder="../static",
     )
     app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///use.db"
-    db = SQLAlchemy(app)
-    app.data_manager = DataManager(db)
-    app.data_manager.load_data() # NOTE: Remove when data is already in database!
+    app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+
+    db.init_app(app)
+    with app.app_context():
+        db.create_all()
+        app.data_manager = DataManager()
+        app.data_manager.load_data() # NOTE: Remove when data is already in database!
+        
     app.register_blueprint(main)
     return app
