@@ -1,7 +1,11 @@
 {
-  "category": "Campus & Community",
-  "last_updated": "2025-11-23",
-  "data_source": "UNH official websites, sustainability institute pages, and campus program documentation",
+  "category": {
+    "name": "Campus & Community",
+    "description": "UNH has integrated sustainability into the fabric of campus life through multiple initiatives that address building design, operations, student engagement, and community partnerships. These programs demonstrate how universities can embed sustainability across all campus operations while fostering a culture of environmental and social responsibility among students and staff.",
+    "total_programs": 8,
+    "last_updated": "2026-04-07",
+    "data_source": "UNH official websites, sustainability institute pages, and campus program documentation"
+  },
   "programs": [
     {
       "program_id": "CC001",

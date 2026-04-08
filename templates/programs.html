@@ -26,7 +26,7 @@
     {% for program in programs %}
     <article class="card program-card">
         <p class="eyebrow">{{ program.category }}</p>
-        <h2>{{ program.program_name }}</h2>
+        <h2>{{ program.name }}</h2>
 
         {% if program.get_description() %}
         <p>{{ program.get_description() }}</p>

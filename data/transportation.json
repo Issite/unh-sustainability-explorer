@@ -1,7 +1,11 @@
 {
-  "category": "Transportation",
-  "last_updated": "2025-11-23",
-  "data_source": "UNH official websites and sustainability pages",
+  "category": {
+    "name": "Transportation",
+    "description": "UNH has implemented a comprehensive suite of transportation initiatives designed to reduce single-occupancy vehicles, promote sustainable commuting options, and minimize transportation-related emissions. These programs include public transit systems, active transportation options, vehicle fleet management, and shared mobility services that provide viable alternatives to personal car use.",
+    "total_programs": 7,
+    "last_updated": "2026-04-07",
+    "data_source": "UNH official websites and sustainability pages"
+  },
   "programs": [
     {
       "program_id": "TR001",

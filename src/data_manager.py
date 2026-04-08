@@ -35,7 +35,7 @@ class DataManager:
         inspector = inspect(db.engine)
         if inspector.get_table_names():
             print("Database already has tables. Skipping data loading.")
-            return
+            # return
         
         files = {
             "dining": ("food-dinning.json", FoodProgram),
@@ -76,6 +76,7 @@ class DataManager:
                 """program = program_class(program_dict)
                 category.add_program(program)"""
                 db.session.add(program)
+                print(f"Added program {program.id} to database.")
             
             db.session.commit()
 
@@ -97,9 +98,7 @@ class DataManager:
         :return: A list of all Program objects
         :rtype: list
         """
-        programs = []
-        for category in self.categories.values():
-            programs.extend(category.get_all_programs())
+        programs = db.session.query(SustainabilityProgram).all()
         return programs
 
     def get_program_by_id(self, program_id):
@@ -111,34 +110,35 @@ class DataManager:
         :return: The Program object if found, else None
         :rtype: object or None
         """
-        for category in self.categories.values():
-            program = category.get_program_by_id(program_id)
-            if program:
-                return program
+        program = db.session.query(SustainabilityProgram).filter_by(id=program_id).first()
+        if program:
+            return program
         return None
 
-    def search_programs(self, query):
+    def search_programs(self, category, keyword):
         """
         Search for programs by name or description.
 
-        :param query: The search query string
-        :type query: str
+        :param category: The category to filter by (optional)
+        :type category: str or None
+        :param keyword: The search query string (optional)
+        :type keyword: str or None
         :return: A list of matching Program objects
         :rtype: list
         """
-        query = query.lower()
-        results = []
+        keyword = keyword.lower() if keyword else ""
 
-        for program in self.get_all_programs():
-            name = getattr(program, "program_name", "").lower()
-
-            if hasattr(program, "get_description"):
-                description = program.get_description().lower()
-            else:
-                description = ""
-
-            if query in name or query in description:
-                results.append(program)
+        if category and category in self.categories:
+            category_name = self.categories[category].get_name()
+            results = db.session.query(SustainabilityProgram).filter(
+                (SustainabilityProgram.category == category_name) & (
+                    SustainabilityProgram.name.ilike(f"%{keyword}%") | SustainabilityProgram.description.ilike(f"%{keyword}%")
+                )
+            ).all()
+        else:
+            results = db.session.query(SustainabilityProgram).filter(
+                (SustainabilityProgram.name.ilike(f"%{keyword}%")) | (SustainabilityProgram.description.ilike(f"%{keyword}%"))
+            ).all()
 
         return results
 

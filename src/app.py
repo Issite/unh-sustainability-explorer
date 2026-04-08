@@ -24,20 +24,13 @@ def index():
 
 @main.route('/programs')
 def programs():
-    """Renders all programs (no search yet)."""
+    """Renders all programs."""
 
     category = request.args.get('category', None)
     keyword_string = request.args.get('keyword', None)
 
-    if keyword_string:
-        programs = current_app.data_manager.search_programs(keyword_string)
-    else:
-        programs = current_app.data_manager.get_all_programs()
-
-    if category:
-        # CUUUUURSED
-        programs = [p for p in programs if p.category == current_app.data_manager.get_all_categories()[category].get_name()]
-
+    programs = current_app.data_manager.search_programs(category, keyword_string)
+    
     if not programs:
         return render_template('programs.html', programs=[], message="No programs found matching your criteria.")
 
@@ -89,6 +82,6 @@ def create_app():
         db.create_all()
         app.data_manager = DataManager()
         app.data_manager.load_data() # NOTE: Remove when data is already in database!
-        
+
     app.register_blueprint(main)
     return app

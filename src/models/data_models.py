@@ -27,7 +27,7 @@ class SustainabilityProgram(db.Model):
         self.id = program_data.get('program_id')
         self.name = program_data.get('program_name')
         self.category = program_data.get('category')
-        self.description = program_data.get('full_description', '')
+        self.description = program_data.get('description', '')
         
         self.subcategory = program_data.get('subcategory', '')
         self.status = program_data.get('status', 'Unknown')
@@ -37,4 +37,27 @@ class SustainabilityProgram(db.Model):
 
         self.additional_info = {k: v for k, v in program_data.items() if k not in {'program_id', 'program_name', 'category', 'full_description', 'subcategory', 'status', 'launch_date', 'related_programs', 'sources'}}
 
+    def get_category(self):
+        """Return program category."""
+        return self.category
     
+    def get_description(self):
+        """Return program description."""
+        return self.description
+    
+    def get_related_programs(self):
+        """Return list of related program IDs."""
+        return self.related_programs
+    
+    def get_metrics(self):
+        """Return metrics (to be overridden by subclasses)."""
+        return {}
+    
+    def display_summary(self):
+        """Return formatted program summary."""
+        return f"""Program ID: {self.id}
+            Name: {self.name}
+            Category: {self.category}
+            Status: {self.status}
+            Description: {self.description[:200]}...
+            """

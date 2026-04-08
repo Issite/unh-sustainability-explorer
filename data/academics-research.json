@@ -1,7 +1,11 @@
 {
-  "category": "Academics & Research",
-  "last_updated": "2025-11-23",
-  "data_source": "UNH official academic catalogs, sustainability institute pages, and research program websites",
+  "category": {
+    "name": "Academics & Research",
+    "description": "The University of New Hampshire offers a comprehensive range of academic programs and research initiatives focused on sustainability. These programs span from undergraduate and graduate degree options in sustainability-related fields to specialized research centers and innovative interdisciplinary programs. UNH's academic programs provide students with the knowledge and skills to address complex sustainability challenges across environmental, social, and economic dimensions.",
+    "total_programs": 7,
+    "last_updated": "2026-04-07",
+    "data_source": "UNH official academic catalogs, sustainability institute pages, and research program websites"
+  },
   "programs": [
     {
       "program_id": "AR001",
