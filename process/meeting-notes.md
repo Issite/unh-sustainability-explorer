@@ -21,9 +21,7 @@
 * Implemented a DataManager to load and manage the data
 * Fixed the templates to load correctly.
 * Programs page now displays all programs - *They are not perfectly displayed yet*
-### Next steps:
-* Improve filtering by category
-* Expand API endpoints for program data
-* Connect to a database (replace JSON later)
-* Polish UI and styling for better user experience
+## 4/1-8 2026
+* We met in class and the following day met to work on the project poster.
+* We communicated through discord on how it was going and where we were at.
 

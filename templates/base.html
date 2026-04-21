@@ -8,9 +8,10 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="{{ url_for('main.index') }}">UNH Sustainability Explorer</a>
-      <nav>
+    <div class="nav-wrap">
+      <a class="brand" href="{{ url_for('main.index') }}">Sustainability</a>
+
+      <nav class="main-nav">
         <a href="{{ url_for('main.index') }}">Home</a>
         <a href="{{ url_for('main.programs') }}">Programs</a>
         <a href="{{ url_for('main.statistics') }}">Statistics</a>
@@ -18,7 +19,7 @@
     </div>
   </header>
 
-  <main class="container page-content">
+  <main>
     {% block content %}{% endblock %}
   </main>
 </body>

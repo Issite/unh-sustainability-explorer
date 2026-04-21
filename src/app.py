@@ -22,7 +22,13 @@ data_manager.load_data()
 def index():
     """Renders the homepage with a list of categories."""
     categories = data_manager.get_all_categories()
-    return render_template('index.html', categories=categories)
+    programs = data_manager.get_all_programs()
+
+    return render_template(
+        'index.html',
+        categories=categories,
+        programs=programs
+    )
 
 
 @main.route('/programs')
@@ -86,12 +92,3 @@ def create_app():
     )
     app.register_blueprint(main)
     return app
-
-
-# app.py should not be called from the command line,
-# Use `python3 main.py` from project root instead.
-"""
-if __name__ == "__main__":
-    app = create_app()
-    app.run(debug=True)
-"""
