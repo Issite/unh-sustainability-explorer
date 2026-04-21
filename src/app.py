@@ -19,7 +19,13 @@ main = Blueprint("main", __name__)
 def index():
     """Renders the homepage with a list of categories."""
     categories = current_app.data_manager.get_all_categories()
-    return render_template('index.html', categories=categories)
+    programs = current_app.data_manager.get_all_programs()
+
+    return render_template(
+        'index.html',
+        categories=categories,
+        programs=programs
+    )
 
 
 @main.route('/programs')

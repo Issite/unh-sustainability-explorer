@@ -1,49 +1,57 @@
 {% extends "base.html" %}
 
-{% block title %}Programs | UNH Sustainability Explorer{% endblock %}
+{% block title %}Programs{% endblock %}
 
 {% block content %}
-<section class="card">
-    <h1>Browse Sustainability Programs</h1>
-    <p>Explore all UNH sustainability programs.</p>
-    <div class="filters">
-        <form method="get" class="search-form">
-            <input type="text" name="keyword" placeholder="Search programs..." value="{{ request.args.get('keyword', '') }}">
-            
-            <select name="category">
-                <option value="">All Categories</option>
-                {% for category in categories %}
-                    <option value="{{ category.get_id() }}" {% if request.args.get('category') == category.get_id() %}selected{% endif %}>{{ category.get_name() }}</option>
-                {% endfor %}
-            </select>
-            
-            <button type="submit" class="button">Search</button>
-        </form>
-    </div>
-</section>
+<div class="container page-content">
+  <h1>Programs</h1>
 
-<section class="program-grid">
+  <form class="search-bar" method="GET" action="{{ url_for('main.programs') }}">
+    <input
+      type="text"
+      name="keyword"
+      placeholder="Search programs..."
+      value="{{ request.args.get('keyword', '') }}"
+    >
+
+    <select name="category">
+      <option value="">All Categories</option>
+      {% for category in categories %}
+        <option
+          value="{{ category.get_id() }}"
+          {% if request.args.get('category') == category.get_id() %}selected{% endif %}
+        >
+          {{ category.get_name() }}
+        </option>
+      {% endfor %}
+    </select>
+
+    <button type="submit">Search</button>
+  </form>
+
+  {% if message %}
+    <p class="message">{{ message }}</p>
+  {% endif %}
+
+  <div class="program-grid">
     {% for program in programs %}
-    <article class="card program-card">
-        <p class="eyebrow">{{ program.category }}</p>
-        <h2>{{ program.name }}</h2>
-
-        {% if program.get_description() %}
-        <p>{{ program.get_description() }}</p>
-        {% endif %}
-
-        <div class="program-actions">
-            <a class="button button-secondary"
-               href="{{ url_for('main.program_detail', program_id=program.program_id) }}">
-               View Program
-            </a>
+      <div class="program-card">
+        <div class="program-header">
+          <span class="program-category">{{ program.category }}</span>
         </div>
-    </article>
-    {% else %}
-    <article class="card empty-state">
-        <h2>No programs available.</h2>
-        <p>Program data could not be displayed.</p>
-    </article>
+
+        <h3>{{ program.name }}</h3>
+
+        <p class="program-description">
+          {{ program.get_description()[:220] }}{% if program.get_description()|length > 220 %}...{% endif %}
+        </p>
+
+        <a class="program-link"
+           href="{{ url_for('main.program_detail', program_id=program.id) }}">
+          View Details →
+        </a>
+      </div>
     {% endfor %}
-</section>
+  </div>
+</div>
 {% endblock %}
