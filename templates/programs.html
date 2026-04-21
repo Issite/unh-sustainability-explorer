@@ -16,12 +16,12 @@
 
     <select name="category">
       <option value="">All Categories</option>
-      {% for key, category_obj in categories.items() %}
+      {% for category in categories %}
         <option
-          value="{{ key }}"
-          {% if request.args.get('category') == key %}selected{% endif %}
+          value="{{ category.get_id() }}"
+          {% if request.args.get('category') == category.get_id() %}selected{% endif %}
         >
-          {{ category_obj.get_name() }}
+          {{ category.get_name() }}
         </option>
       {% endfor %}
     </select>
@@ -40,14 +40,14 @@
           <span class="program-category">{{ program.category }}</span>
         </div>
 
-        <h3>{{ program.program_name }}</h3>
+        <h3>{{ program.name }}</h3>
 
         <p class="program-description">
           {{ program.get_description()[:220] }}{% if program.get_description()|length > 220 %}...{% endif %}
         </p>
 
         <a class="program-link"
-           href="{{ url_for('main.program_detail', program_id=program.program_id) }}">
+           href="{{ url_for('main.program_detail', program_id=program.id) }}">
           View Details →
         </a>
       </div>

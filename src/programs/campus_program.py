@@ -1,6 +1,6 @@
 """Campus and community program model for UNH sustainability programs."""
 
-from src.models.sustainability_program import SustainabilityProgram
+from src.programs.sustainability_program import SustainabilityProgram
 
 # Attribute configurations
 CAMPUS_DICT_ATTRS = [

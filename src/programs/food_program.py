@@ -1,4 +1,4 @@
-from src.models.sustainability_program import SustainabilityProgram
+from src.programs.sustainability_program import SustainabilityProgram
 
 class FoodProgram(SustainabilityProgram):
     """Food & Dining specific sustainability program."""

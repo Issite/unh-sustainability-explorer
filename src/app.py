@@ -1,5 +1,3 @@
-from flask import abort
-
 from flask import (
     Blueprint,
     Flask,
@@ -8,21 +6,20 @@ from flask import (
     render_template,
     request,
     url_for,
+    abort,
+    current_app
 )
+from src.data_manager import DataManager
+from src.models.data_models import db
 
-from src.models.data_manager import DataManager
 main = Blueprint("main", __name__)
-
-
-data_manager = DataManager()
-data_manager.load_data()
 
 
 @main.route('/')
 def index():
     """Renders the homepage with a list of categories."""
-    categories = data_manager.get_all_categories()
-    programs = data_manager.get_all_programs()
+    categories = current_app.data_manager.get_all_categories()
+    programs = current_app.data_manager.get_all_programs()
 
     return render_template(
         'index.html',
@@ -33,26 +30,19 @@ def index():
 
 @main.route('/programs')
 def programs():
-    """Renders all programs (no search yet)."""
+    """Renders all programs."""
 
     category = request.args.get('category', None)
     keyword_string = request.args.get('keyword', None)
 
-    if keyword_string:
-        programs = data_manager.search_programs(keyword_string)
-    else:
-        programs = data_manager.get_all_programs()
-
-    if category:
-        # CUUUUURSED
-        programs = [p for p in programs if p.category == data_manager.get_all_categories()[category].get_name()]
-
+    programs = current_app.data_manager.search_programs(category, keyword_string)
+    
     if not programs:
         return render_template('programs.html', programs=[], message="No programs found matching your criteria.")
 
     return render_template(
         'programs.html',
-        categories=data_manager.get_all_categories(),
+        categories=current_app.data_manager.get_all_categories(),
         programs=programs
     )
 
@@ -60,7 +50,7 @@ def programs():
 @main.route('/programs/<program_id>')
 def program_detail(program_id):
     """Render the detail page for one program."""
-    program = data_manager.get_program_by_id(program_id)
+    program = current_app.data_manager.get_program_by_id(program_id)
 
     if not program:
         abort(404)
@@ -90,5 +80,14 @@ def create_app():
         template_folder="../templates",
         static_folder="../static",
     )
+    app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///use.db"
+    app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
+
+    db.init_app(app)
+    with app.app_context():
+        db.create_all()
+        app.data_manager = DataManager()
+        app.data_manager.load_data() # NOTE: Remove when data is already in database!
+
     app.register_blueprint(main)
     return app
