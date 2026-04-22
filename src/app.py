@@ -1,6 +1,9 @@
+import random
+import dotenv
 from flask import (
     Blueprint,
     Flask,
+    flash,
     jsonify,
     redirect,
     render_template,
@@ -9,8 +12,16 @@ from flask import (
     abort,
     current_app
 )
+from flask_login import (
+    LoginManager,
+    login_user,
+    logout_user,
+    login_required,
+    current_user
+)
+from werkzeug.security import generate_password_hash, check_password_hash
 from src.data_manager import DataManager
-from src.models.data_models import db
+from src.models.data_models import db, User
 
 main = Blueprint("main", __name__)
 
@@ -59,6 +70,7 @@ def program_detail(program_id):
 
 
 @main.route("/statistics")
+@login_required
 def statistics():
     """render statistics page."""
     stats = current_app.data_manager.get_statistics()
@@ -74,6 +86,60 @@ def quiz_placeholder(program_id):
     })
 
 
+@main.route("/register", methods=["GET", "POST"])
+def register():
+    """Handle user registration."""
+    if request.method == "POST":
+        username = request.form["username"].strip()
+        password = request.form["password"]
+
+        if User.query.filter_by(username=username).first():
+            flash("Username already taken.", "error")
+            return redirect(url_for(".register"))
+
+        while id_candidate := random.randint(1, 1000000):
+            if not User.query.get(str(id_candidate)):
+                break
+
+        user = User(
+            user_id=str(id_candidate),
+            username=username,
+            password_hash=generate_password_hash(password)
+        )
+        db.session.add(user)
+        db.session.commit()
+        flash("Account created. Please log in.", "success")
+        return redirect(url_for(".login"))
+
+    return render_template("register.html")
+
+
+@main.route("/login", methods=["GET", "POST"])
+def login():
+    """Handle user login."""
+    if request.method == "POST":
+        username = request.form["username"].strip()
+        password = request.form["password"]
+        user = User.query.filter_by(username=username).first()
+
+        if user and check_password_hash(user.password_hash, password):
+            login_user(user)
+            return redirect(url_for(".index"))
+
+        flash("Invalid username or password.", "error")
+        return redirect(url_for(".login"))
+
+    return render_template("login.html")
+
+
+@main.route("/logout")
+@login_required
+def logout():
+    logout_user()
+    flash("You have been logged out.", "success")
+    return redirect(url_for(".login"))
+
+
 def create_app():
     """Application factory for Flask app."""
     app = Flask(
@@ -81,6 +147,7 @@ def create_app():
         template_folder="../templates",
         static_folder="../static",
     )
+    app.config["SECRET_KEY"] = dotenv.get_key(".env", "SERVER_SECRET_KEY")
     app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///use.db"
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
@@ -89,6 +156,14 @@ def create_app():
         db.create_all()
         app.data_manager = DataManager()
         app.data_manager.load_data() # NOTE: Remove when data is already in database!
+
+    login_manager = LoginManager()
+    login_manager.login_view = "login"
+    login_manager.init_app(app)
+
+    @login_manager.user_loader
+    def load_user(user_id):
+        return User.query.get(int(user_id))
 
     app.register_blueprint(main)
     return app

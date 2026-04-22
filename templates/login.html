@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Log In - UNH Sustainability Explorer{% endblock %}
+
+{% block content %}
+<div class="auth-container">
+  <div class="auth-card">
+    <h1>Log In</h1>
+    <p class="auth-subtitle">Access your sustainability profile</p>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <div class="alert alert-{{ category }}">{{ message }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <form method="POST" class="auth-form">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input 
+          type="text" 
+          id="username" 
+          name="username" 
+          placeholder="Enter your username"
+          required 
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="Enter your password"
+          required 
+        />
+      </div>
+
+      <button type="submit" class="auth-button">Log In</button>
+    </form>
+
+    <p class="auth-footer">
+      Don't have an account? 
+      <a href="{{ url_for('main.register') }}">Create one</a>
+    </p>
+  </div>
+</div>
+{% endblock %}

@@ -1,4 +1,5 @@
 from flask_sqlalchemy import SQLAlchemy
+from flask_login import UserMixin
 
 db = SQLAlchemy()
 
@@ -36,6 +37,14 @@ class SustainabilityProgram(db.Model):
         self.sources = program_data.get('sources', [])
 
         self.additional_info = {k: v for k, v in program_data.items() if k not in {'program_id', 'program_name', 'category', 'full_description', 'subcategory', 'status', 'launch_date', 'related_programs', 'sources'}}
+
+    def get_id(self):
+        """Return program ID."""
+        return self.id
+    
+    def get_name(self):
+        """Return program name."""
+        return self.name
 
     def get_category(self):
         """Return program category."""
@@ -98,3 +107,19 @@ class Category(db.Model):
     def add_program(self):
         """Increment program count for this category."""
         self.programs += 1
+
+class User(db.Model, UserMixin):
+    """Class representing a user."""
+
+    __tablename__ = 'users'
+
+    id = db.Column(db.String, primary_key=True)
+    username = db.Column(db.String, nullable=False, unique=True)
+    password_hash = db.Column(db.String, nullable=False)
+    scores = db.Column(db.PickleType, nullable=True)  # Store dict of quiz scores
+
+    def __init__(self, user_id, username, password_hash):
+        self.id = user_id
+        self.username = username
+        self.password_hash = password_hash
+        self.scores = {}
