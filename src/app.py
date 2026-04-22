@@ -1,6 +1,8 @@
+import random
 from flask import (
     Blueprint,
     Flask,
+    flash,
     jsonify,
     redirect,
     render_template,
@@ -9,8 +11,16 @@ from flask import (
     abort,
     current_app
 )
+from flask_login import (
+    LoginManager,
+    login_user,
+    logout_user,
+    login_required,
+    current_user
+)
+from werkzeug.security import generate_password_hash
 from src.data_manager import DataManager
-from src.models.data_models import db
+from src.models.data_models import db, User
 
 main = Blueprint("main", __name__)
 
@@ -73,6 +83,44 @@ def quiz_placeholder(program_id):
     })
 
 
+@main.route("/register", methods=["GET", "POST"])
+def register():
+    """Handle user registration."""
+    if request.method == "POST":
+        username = request.form["username"].strip()
+        password = request.form["password"]
+
+        if User.query.filter_by(username=username).first():
+            flash("Username already taken.", "error")
+            return redirect(url_for("register"))
+
+        while id_candidate := random.randint(1, 1000000):
+            if not User.query.get(str(id_candidate)):
+                break
+
+        user = User(
+            user_id=str(id_candidate),
+            username=username,
+            password_hash=generate_password_hash(password+salt)
+        )
+        db.session.add(user)
+        db.session.commit()
+        flash("Account created. Please log in.", "success")
+        return redirect(url_for("login"))
+
+    return render_template("register.html")
+
+
+@main.route("/login", methods=["GET", "POST"])
+def login():
+    """Handle user login."""
+    if request.method == "POST":
+        flash("Login functionality coming in a later sprint.", "info")
+        return redirect(url_for("index"))
+
+    return render_template("login.html")
+
+
 def create_app():
     """Application factory for Flask app."""
     app = Flask(
@@ -88,6 +136,14 @@ def create_app():
         db.create_all()
         app.data_manager = DataManager()
         app.data_manager.load_data() # NOTE: Remove when data is already in database!
+
+    login_manager = LoginManager()
+    login_manager.login_view = "login"
+    login_manager.init_app(app)
+
+    @login_manager.user_loader
+    def load_user(user_id):
+        return User.query.get(int(user_id))
 
     app.register_blueprint(main)
     return app
