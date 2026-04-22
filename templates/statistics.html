@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Statistics{% endblock %}
+
+{% block content %}
+<section class="page-header card">
+    <p class="eyebrow">UNH Sustainability Explorer</p>
+    <h1>Program Statistics</h1>
+    <p>Overview of sustainability categories and program totals.</p>
+</section>
+
+<section class="card">
+    {% if stats %}
+        <div class="stats-grid">
+            {% for stat in stats %}
+                <div class="stat-card">
+                    <h2>{{ stat.name }}</h2>
+                    <p><strong>Category ID:</strong> {{ stat.category_id }}</p>
+                    <p><strong>Program Count:</strong> {{ stat.program_count }}</p>
+                </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <p>No statistics available.</p>
+    {% endif %}
+</section>
+{% endblock %}
