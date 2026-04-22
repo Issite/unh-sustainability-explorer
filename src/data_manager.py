@@ -153,7 +153,6 @@ class DataManager:
                     "category_id": category.id,
                     "name": category.get_name(),
                     "program_count": category.get_program_count(),
-                    "metrics": category.get_aggregated_metrics(),
                 }
             )
 

@@ -60,8 +60,9 @@ def program_detail(program_id):
 
 @main.route("/statistics")
 def statistics():
-    """Statistics page placeholder."""
-    return "Statistics coming soon!"
+    """render statistics page."""
+    stats = current_app.data_manager.get_statistics()
+    return render_template("statistics.html", stats=stats)
 
 
 @main.route("/quiz/<program_id>")
