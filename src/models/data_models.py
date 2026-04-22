@@ -1,4 +1,5 @@
 from flask_sqlalchemy import SQLAlchemy
+from flask_login import UserMixin
 
 db = SQLAlchemy()
 
@@ -107,7 +108,7 @@ class Category(db.Model):
         """Increment program count for this category."""
         self.programs += 1
 
-class User(db.Model):
+class User(db.Model, UserMixin):
     """Class representing a user."""
 
     __tablename__ = 'users'

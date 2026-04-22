@@ -94,7 +94,7 @@ def register():
 
         if User.query.filter_by(username=username).first():
             flash("Username already taken.", "error")
-            return redirect(url_for("register"))
+            return redirect(url_for(".register"))
 
         while id_candidate := random.randint(1, 1000000):
             if not User.query.get(str(id_candidate)):
@@ -108,7 +108,7 @@ def register():
         db.session.add(user)
         db.session.commit()
         flash("Account created. Please log in.", "success")
-        return redirect(url_for("login"))
+        return redirect(url_for(".login"))
 
     return render_template("register.html")
 
@@ -123,10 +123,10 @@ def login():
 
         if user and check_password_hash(user.password_hash, password):
             login_user(user)
-            return redirect(url_for("notices"))
+            return redirect(url_for(".index"))
 
         flash("Invalid username or password.", "error")
-        return redirect(url_for("login"))
+        return redirect(url_for(".login"))
 
     return render_template("login.html")
 
@@ -136,7 +136,7 @@ def login():
 def logout():
     logout_user()
     flash("You have been logged out.", "success")
-    return redirect(url_for("login"))
+    return redirect(url_for(".login"))
 
 
 def create_app():
