@@ -1,4 +1,5 @@
 import random
+import dotenv
 from flask import (
     Blueprint,
     Flask,
@@ -18,7 +19,7 @@ from flask_login import (
     login_required,
     current_user
 )
-from werkzeug.security import generate_password_hash
+from werkzeug.security import generate_password_hash, check_password_hash
 from src.data_manager import DataManager
 from src.models.data_models import db, User
 
@@ -69,6 +70,7 @@ def program_detail(program_id):
 
 
 @main.route("/statistics")
+@login_required
 def statistics():
     """Statistics page placeholder."""
     return "Statistics coming soon!"
@@ -101,7 +103,7 @@ def register():
         user = User(
             user_id=str(id_candidate),
             username=username,
-            password_hash=generate_password_hash(password+salt)
+            password_hash=generate_password_hash(password)
         )
         db.session.add(user)
         db.session.commit()
@@ -115,10 +117,26 @@ def register():
 def login():
     """Handle user login."""
     if request.method == "POST":
-        flash("Login functionality coming in a later sprint.", "info")
-        return redirect(url_for("index"))
+        username = request.form["username"].strip()
+        password = request.form["password"]
+        user = User.query.filter_by(username=username).first()
+
+        if user and check_password_hash(user.password_hash, password):
+            login_user(user)
+            return redirect(url_for("notices"))
+
+        flash("Invalid username or password.", "error")
+        return redirect(url_for("login"))
 
     return render_template("login.html")
+
+
+@main.route("/logout")
+@login_required
+def logout():
+    logout_user()
+    flash("You have been logged out.", "success")
+    return redirect(url_for("login"))
 
 
 def create_app():
@@ -128,6 +146,7 @@ def create_app():
         template_folder="../templates",
         static_folder="../static",
     )
+    app.config["SECRET_KEY"] = dotenv.get_key(".env", "SERVER_SECRET_KEY")
     app.config["SQLALCHEMY_DATABASE_URI"] = "sqlite:///use.db"
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
